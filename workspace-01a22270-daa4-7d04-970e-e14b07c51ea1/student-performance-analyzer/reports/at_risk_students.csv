@@ -1,0 +1,73 @@
+student_id,name,gender,semester,average_marks,attendance_pct,study_hours_per_week,n_failing,lowest_mark,failing_subjects_label,primary_driver
+S1027,Student 027,Female,4,43.85,44.7,2.45,4,41.4,"Computer Science, English, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1034,Student 034,Female,5,44.62,48.25,0.5,4,41.4,"Computer Science, English, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1123,Student 123,Female,5,45.05,46.1,0.5,4,36.4,"Computer Science, English, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1203,Student 203,Male,6,45.15,63.0,0.8,4,37.2,"Computer Science, English, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1186,Student 186,Male,5,46.98,70.7,0.5,4,41.5,"Computer Science, English, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1085,Student 085,Male,6,49.8,72.5,3.5,2,49.8,"English, Physics",attendance below 75%; under 5 study hrs/week
+S1159,Student 159,Male,5,53.32,59.199999999999996,2.7,3,43.3,"Computer Science, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1074,Student 074,Female,2,53.45,56.6,0.5,2,41.5,"Computer Science, Mathematics",attendance below 75%; under 5 study hrs/week
+S1225,Student 225,Female,1,54.08,70.2,3.8,2,42.6,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1026,Student 026,Female,3,54.35,68.6,2.5,2,36.3,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1235,Student 235,Male,6,54.6,55.6,0.5,3,45.0,"Computer Science, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1235,Student 235,Female,6,55.0,55.6,0.5,3,45.0,"Computer Science, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1236,Student 236,Male,5,55.1,63.9,3.35,2,41.5,"Computer Science, Physics",attendance below 75%; under 5 study hrs/week
+S1011,Student 011,Female,6,55.55,45.8,0.5,3,43.9,"Computer Science, English, Physics",attendance below 75%; under 5 study hrs/week
+S1119,Student 119,Female,4,55.65,50.8,0.5,3,49.2,"Computer Science, English, Mathematics",attendance below 75%; under 5 study hrs/week
+S1116,Student 116,Male,5,55.78,58.2,1.4,3,44.6,"Computer Science, English, Physics",attendance below 75%; under 5 study hrs/week
+S1019,Student 019,Male,6,56.15,43.0,3.6,3,52.7,"English, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1217,Student 217,Female,5,56.88,61.6,2.6,2,48.1,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1157,Student 157,Female,2,57.2,58.4,2.2,3,49.5,"Computer Science, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1065,Student 065,Male,5,57.85,64.3,4.175,2,46.8,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1117,Student 117,Male,4,58.28,64.5,3.1,2,44.3,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1055,Student 055,Male,4,58.92,60.625,4.3,2,55.3,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1118,Student 118,Male,5,58.92,71.2,2.5,3,50.3,"Computer Science, Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1160,Student 160,Male,6,59.0,60.099999999999994,3.2,1,43.8,Physics,attendance below 75%; under 5 study hrs/week
+S1066,Student 066,Male,1,59.32,53.4,2.7,2,57.9,"English, Mathematics",attendance below 75%; under 5 study hrs/week
+S1064,Student 064,Male,2,59.8,49.9,2.7,2,39.5,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1232,Student 232,Female,4,61.12,49.5,1.0,1,45.5,Physics,attendance below 75%; under 5 study hrs/week
+S1202,Student 202,Male,1,61.57,66.5,4.166666666666667,1,54.9,English,attendance below 75%; under 5 study hrs/week
+S1085,Student 085,Female,6,61.97,72.5,3.5,2,49.8,"English, Physics",attendance below 75%; under 5 study hrs/week
+S1202,Student 202,Female,1,62.3,66.5,2.1,1,54.9,English,attendance below 75%; under 5 study hrs/week
+S1210,Student 210,Male,5,62.82,74.4,2.6,2,48.6,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1032,Student 032,Male,5,62.98,63.699999999999996,4.0,1,56.7,Mathematics,attendance below 75%; under 5 study hrs/week
+S1109,Student 109,Female,6,63.38,67.525,4.4750000000000005,2,51.1,"Computer Science, Mathematics",attendance below 75%; under 5 study hrs/week
+S1211,Student 211,Male,6,63.48,61.5,4.8,2,56.3,"English, Mathematics",attendance below 75%; under 5 study hrs/week
+S1090,Student 090,Male,4,64.15,69.6,4.3,2,57.9,"Computer Science, Physics",attendance below 75%; under 5 study hrs/week
+S1120,Student 120,Male,4,64.7,63.6,4.6,2,54.0,"Mathematics, Physics",attendance below 75%; under 5 study hrs/week
+S1041,Student 041,Female,3,65.64,57.2,4.3,1,55.8,Physics,attendance below 75%; under 5 study hrs/week
+S1154,Student 154,Male,3,67.15,74.6,3.1,1,55.7,Physics,attendance below 75%; under 5 study hrs/week
+S1191,Student 191,Male,6,69.51,68.2,4.6,1,58.4,Mathematics,attendance below 75%; under 5 study hrs/week
+S1228,Student 228,Male,4,69.78,71.9,3.2,1,57.9,Mathematics,attendance below 75%; under 5 study hrs/week
+S1038,Student 038,Female,1,54.28,67.0,7.2,3,43.5,"English, Mathematics, Physics",attendance below 75%
+S1133,Student 133,Male,5,54.58,59.4,5.675,2,43.9,"Mathematics, Physics",attendance below 75%
+S1213,Student 213,Female,6,55.35,83.5,0.5,3,48.5,"Computer Science, English, Physics",under 5 study hrs/week
+S1150,Student 150,Female,3,57.18,67.3,5.3,3,54.0,"Computer Science, English, Mathematics",attendance below 75%
+S1063,Student 063,Male,2,57.8,77.9,0.5,3,52.8,"English, Mathematics, Physics",under 5 study hrs/week
+S1045,Student 045,Male,2,59.62,66.1,7.3,2,55.2,"Computer Science, English",attendance below 75%
+S1124,Student 124,Female,1,60.42,66.9,6.5,1,56.6,English,attendance below 75%
+S1195,Student 195,Female,4,60.58,53.8,5.3,2,55.4,"Computer Science, Physics",attendance below 75%
+S1193,Student 193,Female,4,61.0,52.1,7.7,2,55.0,"English, Physics",attendance below 75%
+S1044,Student 044,Female,5,61.18,52.6,5.5,1,54.7,Physics,attendance below 75%
+S1153,Student 153,Female,3,61.35,71.8,5.0,1,53.7,Physics,attendance below 75%
+S1022,Student 022,Female,4,61.8,69.5,6.65,1,51.5,Mathematics,attendance below 75%
+S1165,Student 165,Male,5,61.9,70.4,7.4,1,46.0,Computer Science,attendance below 75%
+S1212,Student 212,Male,5,63.0,72.0,8.1,1,59.0,Computer Science,attendance below 75%
+S1218,Student 218,Female,4,64.18,56.2,7.9,1,51.8,Mathematics,attendance below 75%
+S1158,Student 158,Male,2,65.3,50.8,6.0,1,53.7,Computer Science,attendance below 75%
+S1189,Student 189,Male,6,65.53,59.4,5.3,1,50.9,Physics,attendance below 75%
+S1196,Student 196,Female,5,65.65,69.7,5.9,2,58.1,"Mathematics, Physics",attendance below 75%
+S1132,Student 132,Male,3,65.73,74.5,5.4,1,51.1,Mathematics,attendance below 75%
+S1018,Student 018,Female,3,66.6,70.9,5.8,1,57.4,Physics,attendance below 75%
+S1185,Student 185,Male,4,67.7,57.7,7.9,1,57.5,Mathematics,attendance below 75%
+S1112,Student 112,Female,6,68.1,64.2,5.75,1,59.0,Physics,attendance below 75%
+S1188,Student 188,Female,6,68.72,68.7,7.2,1,58.9,Mathematics,attendance below 75%
+S1230,Student 230,Female,3,70.42,66.475,7.6,1,56.4,Physics,attendance below 75%
+S1007,Student 007,Male,3,72.78,72.8,8.7,1,56.0,Physics,attendance below 75%
+S1012,Student 012,Male,6,72.97,74.7,7.6,1,56.1,Physics,attendance below 75%
+S1001,Student 001,Male,2,69.39,76.225,10.25,1,56.5,Mathematics,isolated subject difficulty
+S1127,Student 127,Female,2,69.4,77.5,9.0,1,58.1,Physics,isolated subject difficulty
+S1088,Student 088,Female,2,71.15,77.3,6.0,1,59.4,Physics,isolated subject difficulty
+S1080,Student 080,Male,6,72.12,80.6,5.375,1,52.4,Physics,isolated subject difficulty
+S1130,Student 130,Male,6,75.55,81.1,9.1,1,58.9,Physics,isolated subject difficulty
+S1023,Student 023,Male,6,75.62,76.75,9.9,1,59.2,Physics,isolated subject difficulty

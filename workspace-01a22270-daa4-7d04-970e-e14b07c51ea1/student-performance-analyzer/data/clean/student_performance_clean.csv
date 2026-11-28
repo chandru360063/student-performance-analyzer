@@ -1,0 +1,961 @@
+student_id,name,gender,semester,subject,attendance_pct,study_hours_per_week,sleep_hours,part_time_job,marks,grade,pass,attendance_band
+S1096,Student 096,Male,3,Computer Science,83.6,11.7,6.0,0,88.3,B,True,75-85%
+S1020,Student 020,Male,3,Physics,66.9,12.2,7.5,0,68.9,D,True,60-75%
+S1149,Student 149,Female,4,Physics,75.1,10.3,7.9,1,70.7,C,True,75-85%
+S1016,Student 016,Female,3,Computer Science,69.4,9.0,7.6,0,83.9,B,True,60-75%
+S1071,Student 071,Female,5,Mathematics,75.1,8.3,7.0,0,70.5,C,True,75-85%
+S1187,Student 187,Female,4,English,81.1,3.3,6.7,1,75.7,C,True,75-85%
+S1066,Student 066,Male,1,English,53.4,2.7,6.6,0,58.8,F,False,<60%
+S1006,Student 006,Male,2,Computer Science,68.0,11.9,7.5,0,79.5,C,True,60-75%
+S1089,Student 089,Female,4,Mathematics,85.8,10.8,7.2,0,86.5,B,True,85%+
+S1069,Student 069,Female,4,Computer Science,73.5,5.9,6.4,1,77.7,C,True,60-75%
+S1077,Student 077,Female,5,Mathematics,84.8,7.1,5.3,0,69.0,D,True,75-85%
+S1237,Student 237,Female,4,English,83.1,10.0,7.4,0,86.8,B,True,75-85%
+S1214,Student 214,Male,6,Physics,70.5,5.9,7.4,0,75.8,C,True,60-75%
+S1178,Student 178,Male,4,Computer Science,80.6,9.1,4.8,0,76.6,C,True,75-85%
+S1051,Student 051,Female,4,Computer Science,79.6,11.4,8.4,0,87.0,B,True,75-85%
+S1105,Student 105,Male,3,Physics,92.3,5.5,6.3,1,72.1,C,True,85%+
+S1031,Student 031,Male,6,Mathematics,88.1,12.1,5.8,0,79.7,C,True,85%+
+S1068,Student 068,Female,4,Mathematics,76.1,7.1,6.5,0,82.1,B,True,75-85%
+S1091,Student 091,Female,6,Computer Science,76.9,6.8,7.9,1,71.3,C,True,75-85%
+S1084,Student 084,Female,2,English,88.2,10.5,7.0,0,81.7,B,True,85%+
+S1190,Student 190,Female,1,English,72.5,10.7,8.2,0,86.4,B,True,60-75%
+S1047,Student 047,Female,6,Physics,72.5,3.2,6.7,0,60.2,D,True,60-75%
+S1111,Student 111,Female,5,Physics,81.3,9.5,9.6,0,82.2,B,True,75-85%
+S1065,Student 065,Male,5,English,64.3,2.8,8.3,0,69.3,D,True,60-75%
+S1122,Student 122,Male,5,Computer Science,85.3,8.1,7.1,1,84.1,B,True,85%+
+S1024,Student 024,Male,6,Mathematics,69.3,3.9,6.7,0,67.1,D,True,60-75%
+S1175,Student 175,Female,4,English,82.7,9.9,7.1,0,69.7,D,True,75-85%
+S1015,Student 015,Female,2,Computer Science,78.8,11.6,6.7,0,79.9,C,True,75-85%
+S1208,Student 208,Male,4,English,100.0,14.9,6.9,0,88.4,B,True,85%+
+S1218,Student 218,Female,4,Physics,56.2,7.9,6.6,1,61.4,D,True,<60%
+S1103,Student 103,Female,1,Computer Science,84.1,14.5,5.6,0,84.6,B,True,75-85%
+S1235,Student 235,Female,6,Computer Science,55.6,0.5,7.0,0,55.0,F,False,<60%
+S1140,Student 140,Female,1,Mathematics,79.4,6.6,6.8,0,78.3,C,True,75-85%
+S1108,Student 108,Female,1,Mathematics,89.2,13.1,8.6,0,92.7,A,True,85%+
+S1005,Student 005,Female,3,Physics,69.5,12.0,6.1,1,78.3,C,True,60-75%
+S1183,Student 183,Male,1,Physics,86.7,10.1,6.7,0,69.5,D,True,85%+
+S1215,Student 215,Male,1,Computer Science,74.6,5.9,5.3,0,68.9,D,True,60-75%
+S1050,Student 050,Female,6,Computer Science,98.5,8.3,7.1,0,87.6,B,True,85%+
+S1027,Student 027,Female,4,Computer Science,44.7,0.5,5.1,0,45.1,F,False,<60%
+S1165,Student 165,Male,5,Physics,70.4,7.4,6.4,1,65.7,D,True,60-75%
+S1087,Student 087,Male,2,Mathematics,81.1,6.6,7.4,0,81.5,B,True,75-85%
+S1159,Student 159,Male,5,English,75.1,2.7,6.6,0,62.3,D,True,75-85%
+S1040,Student 040,Male,4,Mathematics,82.4,9.8,7.4,0,73.4,C,True,75-85%
+S1236,Student 236,Male,5,English,63.9,8.3,6.8,0,66.4,D,True,60-75%
+S1054,Student 054,Male,2,Computer Science,61.7,9.4,6.0,0,70.0,C,True,60-75%
+S1137,Student 137,Male,2,Mathematics,95.5,6.3,7.0,0,71.9,C,True,85%+
+S1132,Student 132,Male,3,English,74.5,5.4,5.5,0,72.9,C,True,60-75%
+S1136,Student 136,Female,4,English,100.0,9.4,8.2,1,89.5,B,True,85%+
+S1199,Student 199,Female,4,Mathematics,61.6,8.3,9.2,0,82.5,B,True,60-75%
+S1087,Student 087,Male,2,English,81.1,6.6,7.4,0,82.8,B,True,75-85%
+S1169,Student 169,Female,6,Mathematics,61.0,10.4,6.8,0,67.1,D,True,60-75%
+S1059,Student 059,Female,4,Computer Science,90.2,11.4,4.9,0,85.2,B,True,85%+
+S1208,Student 208,Male,4,Physics,100.0,14.9,6.9,0,93.7,A,True,85%+
+S1145,Student 145,Female,4,English,83.4,13.9,7.5,0,82.5,B,True,75-85%
+S1207,Student 207,Female,3,English,74.3,10.7,7.3,0,78.3,C,True,60-75%
+S1060,Student 060,Female,1,Mathematics,86.9,8.3,9.0,0,83.4,B,True,85%+
+S1051,Student 051,Female,4,Physics,79.6,11.4,8.4,0,83.5,B,True,75-85%
+S1149,Student 149,Female,4,Computer Science,75.1,10.3,7.9,1,73.5,C,True,75-85%
+S1106,Student 106,Male,6,English,80.5,8.4,7.4,0,78.1,C,True,75-85%
+S1177,Student 177,Female,5,Computer Science,80.5,10.9,8.0,1,79.7,C,True,75-85%
+S1188,Student 188,Female,6,Computer Science,68.7,7.2,6.8,0,77.2,C,True,60-75%
+S1210,Student 210,Male,5,Mathematics,74.4,2.6,6.7,1,48.6,F,False,60-75%
+S1109,Student 109,Female,6,Computer Science,65.0,3.2,6.8,0,57.3,F,False,60-75%
+S1067,Student 067,Male,3,Mathematics,73.9,6.6,6.8,0,76.7,C,True,60-75%
+S1071,Student 071,Female,5,Physics,82.3,16.5,7.3,0,86.4,B,True,75-85%
+S1212,Student 212,Male,5,English,72.0,8.1,6.1,0,63.4,D,True,60-75%
+S1042,Student 042,Male,1,Computer Science,71.7,10.0,7.2,0,73.0,C,True,60-75%
+S1056,Student 056,Male,1,Computer Science,82.2,11.3,8.6,0,90.9,A,True,75-85%
+S1064,Student 064,Male,2,Mathematics,49.9,2.7,5.4,0,57.0,F,False,<60%
+S1081,Student 081,Male,4,English,70.6,8.8,9.5,1,86.2,B,True,60-75%
+S1032,Student 032,Male,5,English,59.9,4.0,8.5,0,63.1,D,True,<60%
+S1102,Student 102,Male,6,Computer Science,97.3,5.9,4.0,0,83.9,B,True,85%+
+S1197,Student 197,Male,4,Physics,79.7,8.3,8.1,0,75.6,C,True,75-85%
+S1226,Student 226,Male,4,Computer Science,75.1,7.3,7.2,0,80.4,B,True,75-85%
+S1088,Student 088,Female,2,Physics,77.3,6.0,8.5,0,59.4,F,False,75-85%
+S1232,Student 232,Female,4,Mathematics,49.5,1.0,7.2,0,66.5,D,True,<60%
+S1082,Student 082,Female,1,English,87.1,12.9,8.1,0,88.8,B,True,85%+
+S1176,Student 176,Female,4,Computer Science,73.3,9.9,7.6,0,74.3,C,True,60-75%
+S1189,Student 189,Male,6,Computer Science,59.4,5.3,6.5,0,69.3,D,True,<60%
+S1192,Student 192,Female,4,English,89.8,11.2,6.8,0,89.9,B,True,85%+
+S1151,Student 151,Male,5,English,72.0,3.7,8.0,0,82.8,B,True,60-75%
+S1058,Student 058,Male,1,English,68.3,6.6,7.5,1,78.6,C,True,60-75%
+S1097,Student 097,Female,6,Mathematics,84.1,8.9,6.0,0,83.7,B,True,75-85%
+S1239,Student 239,Female,2,Computer Science,75.0,11.2,5.4,0,84.1,B,True,60-75%
+S1159,Student 159,Male,5,Mathematics,53.9,2.7,6.6,0,56.3,F,False,<60%
+S1079,Student 079,Male,5,English,74.4,6.5,8.5,0,81.4,B,True,60-75%
+S1151,Student 151,Male,5,Computer Science,75.1,3.7,8.0,0,71.6,C,True,75-85%
+S1150,Student 150,Female,3,Computer Science,67.3,8.3,6.1,1,58.2,F,False,60-75%
+S1031,Student 031,Male,6,English,88.1,12.1,5.8,0,85.3,B,True,85%+
+S1238,Student 238,Male,3,Computer Science,71.9,6.9,7.0,0,77.0,C,True,60-75%
+S1097,Student 097,Female,6,Computer Science,84.1,8.9,6.0,0,86.4,B,True,75-85%
+S1067,Student 067,Male,3,Physics,73.9,6.6,6.8,0,69.6,D,True,60-75%
+S1104,Student 104,Male,1,English,83.5,7.2,8.2,0,80.2,B,True,75-85%
+S1155,Student 155,Female,2,Computer Science,73.4,13.9,6.3,0,89.7,B,True,60-75%
+S1091,Student 091,Female,6,English,76.9,6.8,7.9,1,90.5,A,True,75-85%
+S1011,Student 011,Female,6,Physics,45.8,0.5,7.4,0,43.9,F,False,<60%
+S1204,Student 204,Female,6,English,85.7,8.1,8.7,0,97.0,A,True,85%+
+S1175,Student 175,Female,4,Mathematics,82.7,9.9,7.1,0,73.9,C,True,75-85%
+S1236,Student 236,Male,5,Mathematics,63.9,1.7,6.8,0,63.7,D,True,60-75%
+S1073,Student 073,Male,5,Mathematics,74.2,7.6,7.0,0,74.3,C,True,60-75%
+S1214,Student 214,Male,6,English,70.5,5.9,7.4,0,79.3,C,True,60-75%
+S1045,Student 045,Male,2,Mathematics,66.1,7.3,8.3,1,63.7,D,True,60-75%
+S1008,Student 008,Male,4,Physics,83.0,11.7,6.4,1,75.8,C,True,75-85%
+S1198,Student 198,Male,1,English,100.0,3.6,5.7,0,93.8,A,True,85%+
+S1127,Student 127,Female,2,Computer Science,77.5,9.0,6.1,1,80.4,B,True,75-85%
+S1072,Student 072,Female,3,Computer Science,72.8,9.7,7.7,0,77.2,C,True,60-75%
+S1021,Student 021,Male,1,Physics,72.1,9.5,6.6,0,67.8,D,True,60-75%
+S1238,Student 238,Male,3,Physics,71.9,6.9,7.0,0,74.0,C,True,60-75%
+S1196,Student 196,Female,5,Computer Science,69.7,5.9,7.3,0,79.8,C,True,60-75%
+S1136,Student 136,Female,4,Computer Science,100.0,9.4,8.2,1,96.3,A,True,85%+
+S1121,Student 121,Male,4,Mathematics,86.2,4.1,9.5,0,66.6,D,True,85%+
+S1057,Student 057,Female,3,Physics,87.8,11.1,6.4,0,84.7,B,True,85%+
+S1092,Student 092,Male,3,Physics,40.8,7.1,8.0,0,64.6,D,True,<60%
+S1073,Student 073,Male,5,Computer Science,74.2,7.6,7.0,0,76.0,C,True,60-75%
+S1191,Student 191,Male,6,Computer Science,68.2,4.6,8.3,1,76.65,C,True,60-75%
+S1124,Student 124,Female,1,Computer Science,66.9,6.5,7.4,0,61.1,D,True,60-75%
+S1123,Student 123,Female,5,Physics,46.1,0.5,9.0,0,36.4,F,False,<60%
+S1027,Student 027,Female,4,Physics,44.7,0.5,5.1,0,46.3,F,False,<60%
+S1036,Student 036,Female,1,Physics,79.8,11.1,7.9,0,73.5,C,True,75-85%
+S1002,Student 002,Female,5,English,85.0,11.1,7.7,0,80.2,B,True,75-85%
+S1193,Student 193,Female,4,English,52.1,7.7,4.7,0,58.8,F,False,<60%
+S1080,Student 080,Male,6,Physics,80.6,4.4,6.1,0,52.4,F,False,75-85%
+S1038,Student 038,Female,1,English,64.3,7.2,5.2,1,52.4,F,False,60-75%
+S1181,Student 181,Male,2,Physics,96.2,10.6,6.2,0,84.8,B,True,85%+
+S1061,Student 061,Male,5,Mathematics,90.6,8.4,7.7,0,79.5,C,True,85%+
+S1103,Student 103,Female,1,Physics,75.1,14.5,5.6,0,79.6,C,True,75-85%
+S1141,Student 141,Male,3,Physics,79.7,7.0,9.3,1,69.3,D,True,75-85%
+S1234,Student 234,Male,5,Computer Science,76.6,11.1,5.3,0,82.7,B,True,75-85%
+S1037,Student 037,Female,6,Computer Science,62.7,3.6,7.4,0,62.8,D,True,60-75%
+S1131,Student 131,Female,6,Physics,69.8,12.7,5.6,0,69.1,D,True,60-75%
+S1066,Student 066,Male,1,Physics,53.4,2.7,6.6,0,60.2,D,True,<60%
+S1055,Student 055,Male,4,English,75.1,4.3,6.3,0,61.1,D,True,75-85%
+S1169,Student 169,Female,6,Physics,61.0,10.4,6.8,0,60.0,D,True,60-75%
+S1038,Student 038,Female,1,Physics,64.3,7.2,5.2,1,43.5,F,False,60-75%
+S1185,Student 185,Male,4,Mathematics,57.7,7.9,5.6,0,57.5,F,False,<60%
+S1068,Student 068,Female,4,Physics,75.1,7.1,6.5,0,64.1,D,True,75-85%
+S1059,Student 059,Female,4,Physics,90.2,11.4,4.9,0,82.2,B,True,85%+
+S1111,Student 111,Female,5,Mathematics,81.3,9.5,9.6,0,80.3,B,True,75-85%
+S1021,Student 021,Male,1,Computer Science,72.1,9.5,6.6,0,78.0,C,True,60-75%
+S1211,Student 211,Male,6,Physics,61.5,4.8,5.0,0,65.5,D,True,60-75%
+S1073,Student 073,Male,5,Physics,74.2,7.6,7.0,0,72.9,C,True,60-75%
+S1211,Student 211,Male,6,Mathematics,61.5,4.8,5.0,0,56.3,F,False,60-75%
+S1116,Student 116,Male,5,Physics,58.2,1.4,7.6,1,57.8,F,False,<60%
+S1189,Student 189,Male,6,Physics,59.4,5.3,6.5,0,50.9,F,False,<60%
+S1076,Student 076,Female,4,English,76.1,2.6,9.5,0,80.7,B,True,75-85%
+S1152,Student 152,Male,2,Computer Science,71.1,4.0,5.5,1,66.8,D,True,60-75%
+S1125,Student 125,Female,5,Computer Science,83.9,9.4,8.1,0,71.6,C,True,75-85%
+S1114,Student 114,Male,6,Computer Science,70.4,6.9,6.3,0,72.7,C,True,60-75%
+S1107,Student 107,Female,5,Physics,79.5,14.0,5.5,0,78.5,C,True,75-85%
+S1138,Student 138,Male,2,Mathematics,93.9,10.2,4.5,0,70.5,C,True,85%+
+S1089,Student 089,Female,4,Physics,85.8,10.8,7.2,0,88.8,B,True,85%+
+S1228,Student 228,Male,4,Computer Science,71.9,3.2,5.7,0,76.7,C,True,60-75%
+S1147,Student 147,Female,3,Computer Science,71.0,11.8,7.1,1,78.4,C,True,60-75%
+S1169,Student 169,Female,6,English,61.0,8.3,6.8,0,84.6,B,True,60-75%
+S1200,Student 200,Female,6,Mathematics,90.7,10.2,5.9,0,66.4,D,True,85%+
+S1057,Student 057,Female,3,Computer Science,75.1,11.1,6.4,0,93.7,A,True,75-85%
+S1118,Student 118,Male,5,Physics,69.9,2.5,6.6,0,50.3,F,False,60-75%
+S1168,Student 168,Male,4,English,82.6,7.5,7.4,1,72.1,C,True,75-85%
+S1138,Student 138,Male,2,Physics,93.9,10.2,7.0,0,75.6,C,True,85%+
+S1082,Student 082,Female,1,Physics,87.1,8.3,8.1,0,79.2,C,True,85%+
+S1079,Student 079,Male,5,Mathematics,74.4,6.5,8.5,0,79.8,C,True,60-75%
+S1003,Student 003,Male,2,Computer Science,47.5,7.3,10.0,0,68.3,D,True,<60%
+S1020,Student 020,Male,3,English,66.9,12.2,7.5,0,93.0,A,True,60-75%
+S1053,Student 053,Male,1,Physics,81.1,12.1,7.4,1,74.6,C,True,75-85%
+S1155,Student 155,Female,2,Physics,73.4,8.3,6.3,0,86.9,B,True,60-75%
+S1143,Student 143,Male,1,Computer Science,72.9,8.2,6.6,0,65.6,D,True,60-75%
+S1166,Student 166,Female,2,Mathematics,76.2,7.5,6.3,0,65.1,D,True,75-85%
+S1063,Student 063,Male,2,Computer Science,77.9,0.5,7.6,0,63.3,D,True,75-85%
+S1186,Student 186,Male,5,Physics,70.7,0.5,4.0,0,41.5,F,False,60-75%
+S1066,Student 066,Male,1,Mathematics,53.4,2.7,6.6,0,57.9,F,False,<60%
+S1142,Student 142,Male,3,Mathematics,81.0,10.9,5.4,0,64.9,D,True,75-85%
+S1055,Student 055,Male,4,Physics,55.8,4.3,6.3,0,58.0,F,False,<60%
+S1193,Student 193,Female,4,Physics,52.1,7.7,4.7,0,55.0,F,False,<60%
+S1015,Student 015,Female,2,Physics,78.8,11.6,6.7,0,67.8,D,True,75-85%
+S1164,Student 164,Female,3,Computer Science,86.2,8.7,5.7,0,83.7,B,True,85%+
+S1018,Student 018,Female,3,English,70.9,5.8,7.4,0,76.1,C,True,60-75%
+S1184,Student 184,Female,2,Physics,93.8,11.7,4.9,0,76.8,C,True,85%+
+S1216,Student 216,Male,2,Mathematics,68.0,11.2,6.2,0,80.6,B,True,60-75%
+S1209,Student 209,Female,3,Physics,75.1,8.0,8.5,0,83.7,B,True,75-85%
+S1042,Student 042,Male,1,Physics,71.7,10.0,7.2,0,83.7,B,True,60-75%
+S1050,Student 050,Female,6,Mathematics,98.5,10.5,7.1,0,85.1,B,True,85%+
+S1225,Student 225,Female,1,Computer Science,70.2,3.8,6.6,1,64.7,D,True,60-75%
+S1214,Student 214,Male,6,Mathematics,70.5,5.9,7.4,0,67.6,D,True,60-75%
+S1200,Student 200,Female,6,English,90.7,10.2,5.9,0,82.3,B,True,85%+
+S1084,Student 084,Female,2,Physics,88.2,10.5,7.0,0,63.3,D,True,85%+
+S1202,Student 202,Male,1,English,66.5,2.1,5.1,0,54.9,F,False,60-75%
+S1118,Student 118,Male,5,Computer Science,75.1,2.5,6.6,0,57.0,F,False,75-85%
+S1079,Student 079,Male,5,Physics,74.4,6.5,8.5,0,61.5,D,True,60-75%
+S1238,Student 238,Male,3,Mathematics,71.9,6.9,7.0,0,75.3,C,True,60-75%
+S1026,Student 026,Female,3,English,68.6,2.5,8.0,1,65.8,D,True,60-75%
+S1174,Student 174,Male,5,English,97.9,13.7,7.1,1,97.0,A,True,85%+
+S1034,Student 034,Female,5,Mathematics,39.3,0.5,8.1,0,47.6,F,False,<60%
+S1032,Student 032,Male,5,Mathematics,59.9,4.0,8.5,0,56.7,F,False,<60%
+S1004,Student 004,Male,5,English,93.1,14.7,6.8,1,94.3,A,True,85%+
+S1193,Student 193,Female,4,Mathematics,52.1,7.7,4.7,0,64.4,D,True,<60%
+S1229,Student 229,Male,3,English,79.3,9.6,6.0,1,79.6,C,True,75-85%
+S1089,Student 089,Female,4,Computer Science,85.8,10.8,7.2,0,86.3,B,True,85%+
+S1212,Student 212,Male,5,Physics,72.0,8.1,6.1,0,61.3,D,True,60-75%
+S1075,Student 075,Female,6,Computer Science,77.6,6.4,6.5,0,78.5,C,True,75-85%
+S1240,Student 240,Female,4,English,100.0,17.3,5.6,0,86.7,B,True,85%+
+S1110,Student 110,Male,6,Mathematics,64.4,7.6,7.3,1,62.1,D,True,60-75%
+S1142,Student 142,Male,3,Physics,81.0,10.9,5.4,0,67.3,D,True,75-85%
+S1078,Student 078,Male,6,Mathematics,84.0,3.2,8.4,0,65.4,D,True,75-85%
+S1044,Student 044,Female,5,Computer Science,52.6,5.5,8.6,1,60.8,D,True,<60%
+S1026,Student 026,Female,3,Physics,68.6,2.5,8.0,1,36.3,F,False,60-75%
+S1083,Student 083,Male,3,Mathematics,77.6,6.4,8.1,0,64.6,D,True,75-85%
+S1219,Student 219,Male,1,Mathematics,73.6,12.0,5.5,1,69.8,D,True,60-75%
+S1094,Student 094,Female,1,Physics,43.3,9.3,7.8,0,65.5,D,True,<60%
+S1022,Student 022,Female,4,Computer Science,69.5,6.1,6.4,0,60.9,D,True,60-75%
+S1088,Student 088,Female,2,Computer Science,77.3,6.0,8.5,0,83.3,B,True,75-85%
+S1134,Student 134,Female,3,English,88.8,15.8,5.1,0,93.5,A,True,85%+
+S1124,Student 124,Female,1,Physics,66.9,6.5,7.4,0,63.0,D,True,60-75%
+S1003,Student 003,Male,2,Mathematics,47.5,7.3,10.0,0,83.1,B,True,<60%
+S1102,Student 102,Male,6,Mathematics,97.3,5.9,4.0,0,69.6,D,True,85%+
+S1034,Student 034,Female,5,English,75.1,0.5,8.1,0,42.3,F,False,75-85%
+S1028,Student 028,Female,2,Computer Science,70.7,10.1,7.9,1,75.0,C,True,60-75%
+S1239,Student 239,Female,2,Physics,75.0,11.2,5.4,0,76.8,C,True,60-75%
+S1209,Student 209,Female,3,Mathematics,70.0,8.0,8.5,0,79.3,C,True,60-75%
+S1194,Student 194,Male,1,Computer Science,75.1,8.8,7.7,1,75.5,C,True,75-85%
+S1006,Student 006,Male,2,Mathematics,68.0,11.9,7.5,0,77.3,C,True,60-75%
+S1055,Student 055,Male,4,Mathematics,55.8,4.3,6.3,0,55.3,F,False,<60%
+S1060,Student 060,Female,1,Physics,86.9,8.3,9.0,0,71.2,C,True,85%+
+S1125,Student 125,Female,5,English,83.9,9.4,8.1,0,88.5,B,True,75-85%
+S1132,Student 132,Male,3,Physics,74.5,5.4,7.0,0,66.4,D,True,60-75%
+S1191,Student 191,Male,6,Physics,68.2,4.6,8.3,1,67.9,D,True,60-75%
+S1098,Student 098,Female,4,Mathematics,73.8,13.3,5.2,0,75.9,C,True,60-75%
+S1106,Student 106,Male,6,Computer Science,80.5,8.3,7.4,0,72.3,C,True,75-85%
+S1205,Student 205,Female,2,Mathematics,77.9,9.7,6.7,0,69.8,D,True,75-85%
+S1022,Student 022,Female,4,Physics,69.5,8.3,6.4,0,66.0,D,True,60-75%
+S1137,Student 137,Male,2,Computer Science,95.5,6.3,7.0,0,80.7,B,True,85%+
+S1211,Student 211,Male,6,English,61.5,4.8,5.0,0,59.1,F,False,60-75%
+S1134,Student 134,Female,3,Mathematics,75.1,15.8,5.1,0,76.1,C,True,75-85%
+S1051,Student 051,Female,4,English,79.6,11.4,8.4,0,95.7,A,True,75-85%
+S1122,Student 122,Male,5,English,85.3,8.1,7.1,1,77.5,C,True,85%+
+S1026,Student 026,Female,3,Mathematics,68.6,2.5,8.0,1,54.8,F,False,60-75%
+S1085,Student 085,Female,6,Mathematics,72.5,3.5,6.8,0,61.4,D,True,60-75%
+S1011,Student 011,Female,6,Mathematics,45.8,0.5,7.4,0,61.3,D,True,<60%
+S1134,Student 134,Female,3,Computer Science,88.8,15.8,5.1,0,88.3,B,True,85%+
+S1112,Student 112,Female,6,Physics,64.2,8.3,8.7,0,59.0,F,False,60-75%
+S1041,Student 041,Female,3,Physics,57.2,4.3,7.6,0,55.8,F,False,<60%
+S1113,Student 113,Female,2,Physics,88.4,14.5,6.7,1,65.6,D,True,85%+
+S1177,Student 177,Female,5,English,80.5,10.9,8.0,1,79.6,C,True,75-85%
+S1046,Student 046,Male,2,Computer Science,78.4,3.7,7.0,0,64.5,D,True,75-85%
+S1223,Student 223,Male,2,Physics,74.6,6.7,7.9,0,76.0,C,True,60-75%
+S1119,Student 119,Female,4,Mathematics,50.8,0.5,8.6,0,49.2,F,False,<60%
+S1159,Student 159,Male,5,Computer Science,53.9,2.7,6.6,0,51.4,F,False,<60%
+S1141,Student 141,Male,3,Computer Science,79.7,7.0,9.3,1,74.0,C,True,75-85%
+S1075,Student 075,Female,6,Physics,77.6,6.4,6.5,0,69.0,D,True,75-85%
+S1030,Student 030,Male,2,Mathematics,94.8,13.3,7.4,0,91.2,A,True,85%+
+S1056,Student 056,Male,1,Mathematics,82.2,11.3,8.6,0,88.3,B,True,75-85%
+S1011,Student 011,Female,6,Computer Science,45.8,0.5,7.4,0,58.8,F,False,<60%
+S1040,Student 040,Male,4,English,82.4,9.8,7.4,0,89.1,B,True,75-85%
+S1203,Student 203,Male,6,Computer Science,63.0,0.8,6.0,0,47.7,F,False,60-75%
+S1007,Student 007,Male,3,Computer Science,72.8,8.7,7.5,0,81.3,B,True,60-75%
+S1197,Student 197,Male,4,Mathematics,79.7,8.4,8.1,0,69.1,D,True,75-85%
+S1105,Student 105,Male,3,Computer Science,92.3,5.5,6.3,1,72.7,C,True,85%+
+S1082,Student 082,Female,1,Mathematics,87.1,12.9,8.1,0,80.8,B,True,85%+
+S1046,Student 046,Male,2,English,78.4,3.7,4.0,0,81.6,B,True,75-85%
+S1201,Student 201,Male,5,Physics,79.8,5.7,7.8,0,61.0,D,True,75-85%
+S1120,Student 120,Male,4,Computer Science,63.6,4.6,6.9,0,72.5,C,True,60-75%
+S1240,Student 240,Female,4,Mathematics,100.0,17.3,5.6,0,95.2,A,True,85%+
+S1154,Student 154,Male,3,English,74.6,3.1,7.2,0,78.6,C,True,60-75%
+S1212,Student 212,Male,5,Mathematics,72.0,8.1,6.1,0,68.3,D,True,60-75%
+S1216,Student 216,Male,2,Computer Science,68.0,11.2,6.2,0,73.0,C,True,60-75%
+S1093,Student 093,Female,2,Physics,76.6,8.6,7.7,0,69.3,D,True,75-85%
+S1215,Student 215,Male,1,English,74.6,5.9,5.3,0,81.3,B,True,60-75%
+S1228,Student 228,Male,4,Mathematics,71.9,3.2,5.7,0,57.9,F,False,60-75%
+S1110,Student 110,Male,6,English,64.4,7.6,7.3,1,78.6,C,True,60-75%
+S1176,Student 176,Female,4,English,73.3,9.9,7.6,0,78.8,C,True,60-75%
+S1113,Student 113,Female,2,English,88.4,14.5,6.7,1,89.6,B,True,85%+
+S1226,Student 226,Male,4,Physics,75.1,7.3,7.2,0,74.3,C,True,75-85%
+S1122,Student 122,Male,5,Physics,85.3,8.1,7.1,1,80.0,B,True,85%+
+S1095,Student 095,Female,1,Physics,58.6,11.6,6.7,0,64.9,D,True,<60%
+S1194,Student 194,Male,1,Physics,76.3,8.8,7.7,1,61.5,D,True,75-85%
+S1160,Student 160,Male,6,English,55.1,3.2,5.8,0,65.1,D,True,<60%
+S1229,Student 229,Male,3,Physics,79.3,9.6,6.0,1,68.9,D,True,75-85%
+S1008,Student 008,Male,4,Mathematics,83.0,8.3,6.4,1,74.5,C,True,75-85%
+S1156,Student 156,Male,5,Mathematics,97.2,8.3,7.0,0,83.1,B,True,85%+
+S1043,Student 043,Male,2,Computer Science,83.6,9.1,7.0,0,79.4,C,True,75-85%
+S1166,Student 166,Female,2,Physics,76.2,7.5,6.3,0,74.0,C,True,75-85%
+S1127,Student 127,Female,2,English,77.5,9.0,6.1,1,69.8,D,True,75-85%
+S1190,Student 190,Female,1,Physics,72.5,10.7,8.2,0,82.2,B,True,60-75%
+S1035,Student 035,Female,6,English,69.4,7.0,5.3,0,89.9,B,True,60-75%
+S1068,Student 068,Female,4,Computer Science,76.1,7.1,6.5,0,75.3,C,True,75-85%
+S1070,Student 070,Female,5,Physics,97.1,7.2,7.8,0,78.1,C,True,85%+
+S1078,Student 078,Male,6,Computer Science,84.0,3.2,8.4,0,74.7,C,True,75-85%
+S1186,Student 186,Male,5,English,70.7,0.5,4.0,0,47.4,F,False,60-75%
+S1079,Student 079,Male,5,Computer Science,74.4,6.5,8.5,0,84.1,B,True,60-75%
+S1213,Student 213,Female,6,English,83.5,0.5,7.6,0,58.0,F,False,75-85%
+S1163,Student 163,Female,6,English,70.1,11.3,7.0,0,82.5,B,True,60-75%
+S1002,Student 002,Female,5,Computer Science,85.0,11.1,7.7,0,81.0,B,True,75-85%
+S1225,Student 225,Female,1,English,70.2,3.8,6.6,1,62.0,D,True,60-75%
+S1116,Student 116,Male,5,English,58.2,1.4,7.6,1,44.6,F,False,<60%
+S1229,Student 229,Male,3,Mathematics,79.3,9.6,6.0,1,60.3,D,True,75-85%
+S1213,Student 213,Female,6,Computer Science,83.5,0.5,7.6,0,54.4,F,False,75-85%
+S1227,Student 227,Female,1,Computer Science,83.0,9.2,6.1,1,89.0,B,True,75-85%
+S1213,Student 213,Female,6,Mathematics,83.5,0.5,7.6,0,60.5,D,True,75-85%
+S1080,Student 080,Male,6,Mathematics,80.6,4.4,6.1,0,74.2,C,True,75-85%
+S1149,Student 149,Female,4,Mathematics,75.1,10.3,7.9,1,64.5,D,True,75-85%
+S1063,Student 063,Male,2,Physics,77.9,0.5,7.6,0,59.7,F,False,75-85%
+S1146,Student 146,Female,2,Computer Science,72.1,7.3,7.6,1,97.0,A,True,60-75%
+S1077,Student 077,Female,5,Physics,84.8,7.1,5.3,0,65.8,D,True,75-85%
+S1210,Student 210,Male,5,Physics,74.4,2.6,7.0,1,56.7,F,False,60-75%
+S1072,Student 072,Female,3,Physics,72.8,9.7,7.7,0,65.2,D,True,60-75%
+S1052,Student 052,Female,1,Computer Science,65.7,8.4,5.8,0,93.8,A,True,60-75%
+S1108,Student 108,Female,1,Computer Science,75.1,13.1,8.6,0,76.65,C,True,75-85%
+S1070,Student 070,Female,5,English,97.1,7.2,7.8,0,85.1,B,True,85%+
+S1001,Student 001,Male,2,Mathematics,76.6,10.9,7.5,1,56.5,F,False,75-85%
+S1205,Student 205,Female,2,Computer Science,77.9,9.7,6.7,0,84.5,B,True,75-85%
+S1049,Student 049,Male,6,Computer Science,75.3,10.3,5.1,0,80.4,B,True,75-85%
+S1068,Student 068,Female,4,English,76.1,7.1,6.5,0,89.1,B,True,75-85%
+S1034,Student 034,Female,5,Computer Science,39.3,0.5,8.1,0,47.2,F,False,<60%
+S1132,Student 132,Male,3,Computer Science,74.5,5.4,5.5,0,72.5,C,True,60-75%
+S1126,Student 126,Male,4,English,54.2,8.9,6.2,0,80.1,B,True,<60%
+S1173,Student 173,Female,2,Mathematics,82.7,12.1,9.2,0,77.6,C,True,75-85%
+S1126,Student 126,Male,4,Mathematics,54.2,8.9,6.2,0,67.9,D,True,<60%
+S1126,Student 126,Male,4,Physics,54.2,8.9,6.2,0,60.7,D,True,<60%
+S1158,Student 158,Male,2,English,50.8,6.0,5.8,0,76.5,C,True,<60%
+S1155,Student 155,Female,2,English,73.4,13.9,6.3,0,73.1,C,True,60-75%
+S1091,Student 091,Female,6,Mathematics,76.9,6.8,7.9,1,70.5,C,True,75-85%
+S1191,Student 191,Male,6,English,68.2,4.6,8.3,1,75.1,C,True,60-75%
+S1182,Student 182,Male,5,Mathematics,72.3,12.6,8.4,0,70.2,C,True,60-75%
+S1035,Student 035,Female,6,Physics,69.4,7.0,5.3,0,63.1,D,True,60-75%
+S1147,Student 147,Female,3,English,71.0,11.8,7.1,1,84.1,B,True,60-75%
+S1070,Student 070,Female,5,Mathematics,97.1,7.2,7.8,0,86.0,B,True,85%+
+S1052,Student 052,Female,1,Physics,65.7,8.4,7.0,0,61.4,D,True,60-75%
+S1132,Student 132,Male,3,Mathematics,74.5,5.4,5.5,0,51.1,F,False,60-75%
+S1061,Student 061,Male,5,Physics,90.6,8.4,7.7,0,90.6,A,True,85%+
+S1166,Student 166,Female,2,English,76.2,7.5,6.3,0,75.4,C,True,75-85%
+S1087,Student 087,Male,2,Physics,81.1,6.6,7.4,0,74.9,C,True,75-85%
+S1145,Student 145,Female,4,Mathematics,83.4,13.9,7.5,0,68.1,D,True,75-85%
+S1170,Student 170,Male,6,English,75.6,9.2,7.5,0,82.5,B,True,75-85%
+S1136,Student 136,Female,4,Mathematics,100.0,9.4,8.2,1,80.5,B,True,85%+
+S1165,Student 165,Male,5,Mathematics,70.4,7.4,6.4,1,65.2,D,True,60-75%
+S1029,Student 029,Female,2,Mathematics,75.1,9.5,6.6,1,63.2,D,True,75-85%
+S1064,Student 064,Male,2,Computer Science,49.9,2.7,5.4,0,70.5,C,True,<60%
+S1194,Student 194,Male,1,Mathematics,76.3,8.3,7.7,1,67.8,D,True,75-85%
+S1120,Student 120,Male,4,Physics,63.6,4.6,6.9,0,54.0,F,False,60-75%
+S1138,Student 138,Male,2,Computer Science,93.9,10.2,4.5,0,90.5,A,True,85%+
+S1170,Student 170,Male,6,Mathematics,75.6,9.2,7.0,0,78.0,C,True,75-85%
+S1182,Student 182,Male,5,English,72.3,12.6,8.4,0,85.9,B,True,60-75%
+S1141,Student 141,Male,3,Mathematics,79.7,7.0,9.3,1,65.1,D,True,75-85%
+S1174,Student 174,Male,5,Mathematics,97.9,13.7,7.1,1,75.1,C,True,85%+
+S1007,Student 007,Male,3,Mathematics,72.8,8.7,7.5,0,63.6,D,True,60-75%
+S1142,Student 142,Male,3,Computer Science,81.0,10.9,5.4,0,83.3,B,True,75-85%
+S1203,Student 203,Male,6,Physics,63.0,0.8,6.0,0,43.8,F,False,60-75%
+S1074,Student 074,Female,2,Mathematics,56.6,0.5,7.6,0,41.5,F,False,<60%
+S1230,Student 230,Female,3,English,63.6,7.6,6.3,0,69.3,D,True,60-75%
+S1143,Student 143,Male,1,Physics,72.9,8.2,6.6,0,70.1,C,True,60-75%
+S1239,Student 239,Female,2,Mathematics,75.0,11.2,5.4,0,63.1,D,True,60-75%
+S1146,Student 146,Female,2,Mathematics,72.1,7.3,7.6,1,73.4,C,True,60-75%
+S1090,Student 090,Male,4,English,69.6,4.3,6.0,0,75.3,C,True,60-75%
+S1235,Student 235,Male,6,Mathematics,55.6,0.5,7.0,0,50.0,F,False,<60%
+S1221,Student 221,Female,4,Mathematics,89.2,7.9,6.2,1,63.7,D,True,85%+
+S1200,Student 200,Female,6,Physics,90.7,10.2,5.9,0,68.7,D,True,85%+
+S1225,Student 225,Female,1,Physics,70.2,3.8,6.6,1,47.0,F,False,60-75%
+S1133,Student 133,Male,5,Mathematics,59.4,8.3,5.4,0,44.6,F,False,<60%
+S1032,Student 032,Male,5,Computer Science,59.9,4.0,8.5,0,61.9,D,True,<60%
+S1114,Student 114,Male,6,English,70.4,6.9,6.3,0,75.2,C,True,60-75%
+S1186,Student 186,Male,5,Mathematics,70.7,0.5,4.0,0,51.5,F,False,60-75%
+S1042,Student 042,Male,1,Mathematics,71.7,10.0,7.2,0,76.7,C,True,60-75%
+S1111,Student 111,Female,5,Computer Science,81.3,9.5,9.6,0,90.7,A,True,75-85%
+S1109,Student 109,Female,6,Mathematics,65.0,3.2,6.8,0,51.1,F,False,60-75%
+S1120,Student 120,Male,4,English,63.6,4.6,6.9,0,76.1,C,True,60-75%
+S1057,Student 057,Female,3,Mathematics,87.8,11.1,6.4,0,76.6,C,True,85%+
+S1170,Student 170,Male,6,Computer Science,75.6,9.2,7.5,0,79.2,C,True,75-85%
+S1231,Student 231,Female,5,Computer Science,71.6,12.3,5.7,0,79.6,C,True,60-75%
+S1065,Student 065,Male,5,Computer Science,64.3,2.8,8.3,0,60.2,D,True,60-75%
+S1025,Student 025,Male,2,Mathematics,79.3,9.7,6.6,0,67.6,D,True,75-85%
+S1172,Student 172,Male,4,Physics,73.0,8.6,7.0,0,72.8,C,True,60-75%
+S1048,Student 048,Female,1,Computer Science,95.8,8.5,6.8,1,78.7,C,True,85%+
+S1119,Student 119,Female,4,Computer Science,50.8,0.5,8.6,0,55.7,F,False,<60%
+S1193,Student 193,Female,4,Computer Science,52.1,7.7,4.7,0,65.8,D,True,<60%
+S1181,Student 181,Male,2,English,96.2,10.6,6.2,0,97.0,A,True,85%+
+S1099,Student 099,Female,6,Physics,67.7,12.2,7.3,0,69.7,D,True,60-75%
+S1052,Student 052,Female,1,Mathematics,65.7,8.4,5.8,0,71.9,C,True,60-75%
+S1071,Student 071,Female,5,English,82.3,16.5,7.3,0,89.2,B,True,75-85%
+S1172,Student 172,Male,4,English,73.0,8.6,7.0,0,77.5,C,True,60-75%
+S1100,Student 100,Male,1,English,81.3,9.7,6.9,0,76.1,C,True,75-85%
+S1025,Student 025,Male,2,Physics,79.3,9.7,6.6,0,70.9,C,True,75-85%
+S1039,Student 039,Female,3,Computer Science,63.6,4.8,7.0,0,71.4,C,True,60-75%
+S1181,Student 181,Male,2,Computer Science,96.2,10.6,6.2,0,85.6,B,True,85%+
+S1101,Student 101,Male,1,Computer Science,75.1,8.4,6.5,0,88.1,B,True,75-85%
+S1185,Student 185,Male,4,Physics,57.7,7.9,5.6,0,60.1,D,True,<60%
+S1019,Student 019,Male,6,Mathematics,43.0,3.6,9.1,0,54.5,F,False,<60%
+S1214,Student 214,Male,6,Computer Science,70.5,5.9,7.4,0,69.7,D,True,60-75%
+S1070,Student 070,Female,5,Computer Science,97.1,7.2,7.8,0,80.0,B,True,85%+
+S1159,Student 159,Male,5,Physics,53.9,2.7,6.6,0,43.3,F,False,<60%
+S1128,Student 128,Female,4,Physics,85.5,10.8,7.0,0,76.5,C,True,85%+
+S1084,Student 084,Female,2,Mathematics,88.2,10.5,7.0,0,73.9,C,True,85%+
+S1062,Student 062,Female,1,Mathematics,87.6,13.8,6.8,0,86.6,B,True,85%+
+S1209,Student 209,Female,3,Computer Science,70.0,8.0,8.5,0,91.6,A,True,60-75%
+S1033,Student 033,Female,6,Physics,62.3,11.8,8.4,0,88.3,B,True,60-75%
+S1046,Student 046,Female,2,Physics,78.4,3.7,4.0,0,68.6,D,True,75-85%
+S1121,Student 121,Male,4,Physics,86.2,4.1,9.5,0,64.1,D,True,85%+
+S1115,Student 115,Female,2,Physics,76.2,11.4,6.6,0,67.2,D,True,75-85%
+S1124,Student 124,Female,1,English,66.9,6.5,7.4,0,56.6,F,False,60-75%
+S1039,Student 039,Female,3,Physics,63.6,4.8,7.0,0,65.8,D,True,60-75%
+S1013,Student 013,Male,5,Mathematics,65.6,9.6,8.0,1,71.8,C,True,60-75%
+S1183,Student 183,Male,1,Mathematics,86.7,10.1,6.7,0,91.9,A,True,85%+
+S1129,Student 129,Female,6,Physics,84.7,8.1,8.1,0,71.8,C,True,75-85%
+S1217,Student 217,Female,5,Physics,61.6,2.6,6.4,0,52.4,F,False,60-75%
+S1116,Student 116,Male,5,Computer Science,58.2,1.4,7.6,1,54.6,F,False,<60%
+S1224,Student 224,Male,2,Mathematics,92.6,11.7,6.8,0,81.7,B,True,85%+
+S1080,Student 080,Male,6,English,80.6,8.3,6.1,0,80.6,B,True,75-85%
+S1198,Student 198,Male,1,Computer Science,100.0,3.6,5.7,0,90.7,A,True,85%+
+S1228,Student 228,Male,4,Physics,71.9,3.2,5.7,0,67.8,D,True,60-75%
+S1240,Student 240,Female,4,Physics,100.0,17.3,5.6,0,96.3,A,True,85%+
+S1139,Student 139,Male,1,English,75.5,9.3,6.8,0,82.6,B,True,75-85%
+S1110,Student 110,Male,6,Computer Science,64.4,7.6,7.3,1,75.7,C,True,60-75%
+S1177,Student 177,Female,5,Mathematics,80.5,10.9,8.0,1,80.9,B,True,75-85%
+S1165,Student 165,Male,5,Computer Science,70.4,7.4,6.4,1,46.0,F,False,60-75%
+S1021,Student 021,Male,1,English,72.1,9.5,6.6,0,66.5,D,True,60-75%
+S1201,Student 201,Male,5,English,79.8,5.7,7.8,0,82.4,B,True,75-85%
+S1014,Student 014,Male,4,Computer Science,75.6,10.2,6.9,0,76.65,C,True,75-85%
+S1004,Student 004,Male,5,Computer Science,93.1,14.7,6.8,1,91.7,A,True,85%+
+S1164,Student 164,Female,3,Mathematics,86.2,8.7,5.7,0,67.6,D,True,85%+
+S1009,Student 009,Female,5,Physics,76.9,8.7,5.9,0,77.6,C,True,75-85%
+S1073,Student 073,Male,5,English,74.2,7.6,7.0,0,78.6,C,True,60-75%
+S1138,Student 138,Male,2,English,93.9,10.2,4.5,0,87.8,B,True,85%+
+S1030,Student 030,Male,2,English,94.8,13.3,7.4,0,96.8,A,True,85%+
+S1136,Student 136,Female,4,Physics,100.0,9.4,8.2,1,84.4,B,True,85%+
+S1173,Student 173,Female,2,Physics,82.7,12.1,9.2,0,84.0,B,True,75-85%
+S1075,Student 075,Female,6,Mathematics,75.1,6.4,6.5,0,75.7,C,True,75-85%
+S1114,Student 114,Male,6,Mathematics,70.4,6.9,6.3,0,71.4,C,True,60-75%
+S1184,Student 184,Female,2,English,93.8,11.7,4.9,0,76.7,C,True,85%+
+S1062,Student 062,Female,1,Computer Science,87.6,13.8,6.8,0,79.1,C,True,85%+
+S1151,Student 151,Male,5,Physics,72.0,3.7,8.0,0,60.8,D,True,60-75%
+S1105,Student 105,Male,3,Mathematics,92.3,5.5,6.3,1,65.6,D,True,85%+
+S1115,Student 115,Female,2,Mathematics,76.2,8.3,6.6,0,81.3,B,True,75-85%
+S1178,Student 178,Male,4,Physics,80.6,9.1,4.8,0,73.7,C,True,75-85%
+S1139,Student 139,Male,1,Computer Science,75.5,9.3,6.8,0,81.4,B,True,75-85%
+S1170,Student 170,Male,6,Physics,75.6,9.2,7.5,0,74.9,C,True,75-85%
+S1093,Student 093,Female,2,Mathematics,76.6,8.6,7.7,0,75.2,C,True,75-85%
+S1066,Student 066,Male,1,Computer Science,53.4,2.7,6.6,0,60.4,D,True,<60%
+S1090,Student 090,Male,4,Mathematics,69.6,4.3,6.0,0,64.4,D,True,60-75%
+S1097,Student 097,Female,6,Physics,84.1,8.9,6.0,0,85.3,B,True,75-85%
+S1239,Student 239,Female,2,English,75.0,11.2,5.4,0,83.4,B,True,60-75%
+S1173,Student 173,Female,2,English,82.7,12.1,9.2,0,88.0,B,True,75-85%
+S1185,Student 185,Male,4,English,57.7,7.9,5.6,0,83.0,B,True,<60%
+S1171,Student 171,Female,3,Computer Science,59.5,8.4,4.7,0,69.0,D,True,<60%
+S1077,Student 077,Female,5,English,84.8,7.1,5.3,0,69.7,D,True,75-85%
+S1112,Student 112,Female,6,Computer Science,64.2,4.9,8.7,0,78.2,C,True,60-75%
+S1095,Student 095,Female,1,Mathematics,58.6,11.6,6.7,0,63.2,D,True,<60%
+S1012,Student 012,Male,6,Mathematics,74.7,7.6,6.2,1,76.2,C,True,60-75%
+S1157,Student 157,Female,2,Physics,58.4,2.2,6.3,0,49.5,F,False,<60%
+S1035,Student 035,Female,6,Computer Science,69.4,7.0,5.3,0,72.4,C,True,60-75%
+S1044,Student 044,Female,5,Mathematics,52.6,5.5,8.6,1,62.3,D,True,<60%
+S1043,Student 043,Male,2,Mathematics,83.6,9.1,7.3,0,85.6,B,True,75-85%
+S1090,Student 090,Male,4,Physics,69.6,4.3,6.0,0,57.9,F,False,60-75%
+S1168,Student 168,Male,4,Mathematics,82.6,7.5,7.4,1,72.9,C,True,75-85%
+S1092,Student 092,Male,3,English,40.8,7.1,8.0,0,74.4,C,True,<60%
+S1129,Student 129,Female,6,English,84.7,8.1,8.1,0,82.7,B,True,75-85%
+S1099,Student 099,Female,6,Computer Science,75.1,12.2,7.3,0,73.7,C,True,75-85%
+S1013,Student 013,Male,5,English,65.6,9.6,8.0,1,70.2,C,True,60-75%
+S1101,Student 101,Male,1,Mathematics,79.0,8.4,6.5,0,85.3,B,True,75-85%
+S1187,Student 187,Female,4,Physics,81.1,3.3,6.7,1,64.2,D,True,75-85%
+S1179,Student 179,Male,1,Mathematics,80.7,10.5,5.1,0,77.8,C,True,75-85%
+S1205,Student 205,Female,2,Physics,77.9,9.7,6.7,0,77.9,C,True,75-85%
+S1177,Student 177,Female,5,Physics,80.5,10.9,8.0,1,61.7,D,True,75-85%
+S1186,Student 186,Male,5,Computer Science,70.7,0.5,4.0,0,47.5,F,False,60-75%
+S1135,Student 135,Male,5,English,80.1,5.5,7.1,0,90.3,A,True,75-85%
+S1236,Student 236,Male,5,Computer Science,63.9,1.7,6.8,0,48.8,F,False,60-75%
+S1178,Student 178,Male,4,Mathematics,80.6,9.1,4.8,0,84.7,B,True,75-85%
+S1156,Student 156,Male,5,Physics,97.2,14.0,7.0,0,69.2,D,True,85%+
+S1067,Student 067,Male,3,English,73.9,6.6,6.8,0,76.2,C,True,60-75%
+S1228,Student 228,Male,4,English,71.9,3.2,5.7,0,76.7,C,True,60-75%
+S1183,Student 183,Male,1,Computer Science,86.7,10.1,6.7,0,66.3,D,True,85%+
+S1144,Student 144,Male,3,Physics,89.5,13.6,8.9,0,78.6,C,True,85%+
+S1018,Student 018,Female,3,Physics,70.9,5.8,7.4,0,57.4,F,False,60-75%
+S1040,Student 040,Male,4,Computer Science,82.4,8.3,7.4,0,82.1,B,True,75-85%
+S1096,Student 096,Male,3,Physics,83.6,11.7,6.0,0,78.3,C,True,75-85%
+S1115,Student 115,Female,2,Computer Science,76.2,11.4,6.6,0,85.1,B,True,75-85%
+S1016,Student 016,Female,3,Mathematics,69.4,9.0,7.6,0,84.6,B,True,60-75%
+S1004,Student 004,Male,5,Mathematics,93.1,14.7,6.8,1,86.1,B,True,85%+
+S1233,Student 233,Male,5,Computer Science,81.9,7.9,7.8,0,75.7,C,True,75-85%
+S1017,Student 017,Male,1,Physics,90.6,8.4,5.6,0,90.0,A,True,85%+
+S1047,Student 047,Female,6,Computer Science,72.5,3.2,6.7,0,70.2,C,True,60-75%
+S1015,Student 015,Female,2,English,78.8,11.6,6.7,0,93.5,A,True,75-85%
+S1206,Student 206,Female,5,Computer Science,95.1,5.4,7.9,0,72.2,C,True,85%+
+S1226,Student 226,Male,4,English,75.1,7.3,7.2,0,77.3,C,True,75-85%
+S1154,Student 154,Male,3,Physics,74.6,3.1,7.2,0,55.7,F,False,60-75%
+S1223,Student 223,Male,2,Mathematics,74.6,6.7,7.9,0,80.9,B,True,60-75%
+S1180,Student 180,Male,2,Mathematics,74.2,7.8,7.2,0,76.8,C,True,60-75%
+S1050,Student 050,Female,6,Physics,98.5,10.5,7.1,0,76.1,C,True,85%+
+S1018,Student 018,Female,3,Computer Science,70.9,5.8,7.4,0,64.2,D,True,60-75%
+S1085,Student 085,Male,6,Physics,72.5,3.5,6.8,0,49.8,F,False,60-75%
+S1190,Student 190,Female,1,Computer Science,72.5,10.7,8.2,0,74.4,C,True,60-75%
+S1010,Student 010,Female,4,Mathematics,86.8,10.8,9.5,0,65.5,D,True,85%+
+S1010,Student 010,Female,4,Physics,86.8,10.8,9.5,0,79.7,C,True,85%+
+S1023,Student 023,Male,6,Mathematics,77.3,9.9,6.5,0,75.7,C,True,75-85%
+S1117,Student 117,Male,4,Physics,64.5,3.1,6.9,0,50.7,F,False,60-75%
+S1222,Student 222,Male,4,Mathematics,100.0,8.1,7.8,0,84.3,B,True,85%+
+S1054,Student 054,Male,2,English,61.7,9.4,6.0,0,82.0,B,True,60-75%
+S1115,Student 115,Female,2,English,76.2,11.4,6.6,0,83.7,B,True,75-85%
+S1234,Student 234,Male,5,English,76.6,11.1,5.3,0,83.5,B,True,75-85%
+S1156,Student 156,Male,5,Computer Science,97.2,14.0,7.0,0,85.7,B,True,85%+
+S1101,Student 101,Male,1,Physics,79.0,8.4,6.5,0,71.3,C,True,75-85%
+S1192,Student 192,Female,4,Physics,89.8,11.2,6.8,0,69.3,D,True,85%+
+S1053,Student 053,Male,1,Computer Science,81.1,12.1,7.4,1,77.8,C,True,75-85%
+S1088,Student 088,Female,2,English,77.3,6.0,8.5,0,73.5,C,True,75-85%
+S1080,Student 080,Male,6,Computer Science,80.6,4.4,6.1,0,81.3,B,True,75-85%
+S1204,Student 204,Female,6,Mathematics,85.7,8.1,8.7,0,92.6,A,True,85%+
+S1117,Student 117,Male,4,English,64.5,3.1,6.9,0,72.8,C,True,60-75%
+S1020,Student 020,Male,3,Computer Science,75.1,12.2,7.5,0,88.3,B,True,75-85%
+S1206,Student 206,Female,5,Physics,95.1,5.4,7.9,0,69.7,D,True,85%+
+S1094,Student 094,Female,1,Mathematics,43.3,9.3,7.8,0,67.7,D,True,<60%
+S1128,Student 128,Female,4,English,85.5,10.8,7.5,0,83.9,B,True,85%+
+S1060,Student 060,Female,1,Computer Science,86.9,8.3,9.0,0,84.2,B,True,85%+
+S1069,Student 069,Female,4,Mathematics,73.5,5.9,6.4,1,67.0,D,True,60-75%
+S1123,Student 123,Female,5,Computer Science,46.1,0.5,9.0,0,47.2,F,False,<60%
+S1045,Student 045,Male,2,Physics,66.1,7.3,8.3,1,60.0,D,True,60-75%
+S1059,Student 059,Female,4,English,90.2,8.3,4.9,0,87.0,B,True,85%+
+S1195,Student 195,Female,4,Physics,53.8,5.3,7.6,0,55.4,F,False,<60%
+S1154,Student 154,Male,3,Mathematics,74.6,3.1,7.2,0,70.9,C,True,60-75%
+S1076,Student 076,Female,4,Mathematics,76.1,2.6,9.5,0,79.6,C,True,75-85%
+S1229,Student 229,Male,3,Computer Science,79.3,9.6,6.0,1,67.2,D,True,75-85%
+S1207,Student 207,Female,3,Physics,75.1,10.7,7.3,0,64.8,D,True,75-85%
+S1189,Student 189,Male,6,Mathematics,59.4,5.3,6.5,0,67.4,D,True,<60%
+S1032,Student 032,Male,5,Physics,75.1,4.0,8.5,0,70.2,C,True,75-85%
+S1237,Student 237,Female,4,Mathematics,83.1,10.0,7.4,0,92.7,A,True,75-85%
+S1008,Student 008,Male,4,Computer Science,83.0,11.7,6.4,1,84.3,B,True,75-85%
+S1118,Student 118,Male,5,Mathematics,69.9,2.5,6.6,0,57.4,F,False,60-75%
+S1033,Student 033,Female,6,Computer Science,62.3,11.8,8.4,0,78.0,C,True,60-75%
+S1055,Student 055,Male,4,Computer Science,55.8,4.3,6.3,0,61.3,D,True,<60%
+S1093,Student 093,Female,2,Computer Science,76.6,8.6,7.7,0,93.2,A,True,75-85%
+S1127,Student 127,Female,2,Mathematics,77.5,9.0,6.1,1,69.3,D,True,75-85%
+S1117,Student 117,Male,4,Mathematics,64.5,3.1,6.9,0,44.3,F,False,60-75%
+S1234,Student 234,Male,5,Physics,76.6,11.1,5.3,0,74.9,C,True,75-85%
+S1232,Student 232,Female,4,Computer Science,49.5,1.0,7.2,0,64.6,D,True,<60%
+S1058,Student 058,Male,1,Mathematics,68.3,6.6,7.5,1,60.9,D,True,60-75%
+S1173,Student 173,Female,2,Computer Science,82.7,12.1,9.2,0,89.8,B,True,75-85%
+S1164,Student 164,Female,3,English,86.2,8.7,5.7,0,83.5,B,True,85%+
+S1130,Student 130,Male,6,Physics,81.1,9.1,7.0,0,58.9,F,False,75-85%
+S1029,Student 029,Female,2,Physics,69.6,9.5,6.6,1,77.4,C,True,60-75%
+S1047,Student 047,Female,6,Mathematics,72.5,3.2,6.7,0,65.4,D,True,60-75%
+S1110,Student 110,Male,6,Physics,64.4,7.6,7.3,1,67.9,D,True,60-75%
+S1196,Student 196,Female,5,Mathematics,69.7,5.9,7.3,0,58.1,F,False,60-75%
+S1089,Student 089,Female,4,English,85.8,10.8,7.2,0,73.4,C,True,85%+
+S1024,Student 024,Male,6,Physics,69.3,3.9,6.7,0,65.5,D,True,60-75%
+S1204,Student 204,Female,6,Physics,85.7,8.1,8.7,0,80.6,B,True,85%+
+S1174,Student 174,Male,5,Computer Science,97.9,13.7,7.1,1,92.4,A,True,85%+
+S1065,Student 065,Male,5,Physics,64.3,8.3,8.3,0,46.8,F,False,60-75%
+S1102,Student 102,Male,6,Physics,97.3,5.9,4.0,0,64.2,D,True,85%+
+S1218,Student 218,Female,4,English,56.2,7.9,6.6,1,72.2,C,True,<60%
+S1150,Student 150,Female,3,Mathematics,67.3,4.3,6.1,1,54.4,F,False,60-75%
+S1125,Student 125,Female,5,Mathematics,83.9,9.4,8.1,0,84.8,B,True,75-85%
+S1043,Student 043,Male,2,English,75.1,9.1,7.3,0,87.7,B,True,75-85%
+S1051,Student 051,Female,4,Mathematics,79.6,11.4,8.4,0,66.7,D,True,75-85%
+S1114,Student 114,Male,6,Physics,70.4,6.9,6.3,0,70.8,C,True,60-75%
+S1179,Student 179,Male,1,English,80.7,10.5,5.1,0,78.6,C,True,75-85%
+S1143,Student 143,Male,1,Mathematics,72.9,8.2,6.6,0,68.3,D,True,60-75%
+S1231,Student 231,Female,5,Physics,71.6,12.3,5.7,0,71.1,C,True,60-75%
+S1160,Student 160,Male,6,Physics,75.1,3.2,5.8,0,43.8,F,False,75-85%
+S1126,Student 126,Male,4,Computer Science,54.2,8.9,6.2,0,79.7,C,True,<60%
+S1081,Student 081,Male,4,Physics,70.6,8.8,9.5,1,76.8,C,True,60-75%
+S1020,Student 020,Male,3,Mathematics,66.9,12.2,7.5,0,80.9,B,True,60-75%
+S1064,Student 064,Male,2,English,49.9,2.7,5.4,0,72.2,C,True,<60%
+S1224,Student 224,Male,2,English,92.6,11.7,6.8,0,76.7,C,True,85%+
+S1206,Student 206,Female,5,English,95.1,5.4,7.9,0,81.5,B,True,85%+
+S1168,Student 168,Male,4,Physics,82.6,7.5,7.4,1,65.3,D,True,75-85%
+S1058,Student 058,Male,1,Computer Science,68.3,6.6,7.5,1,78.9,C,True,60-75%
+S1188,Student 188,Female,6,English,68.7,7.2,6.8,0,66.6,D,True,60-75%
+S1039,Student 039,Female,3,Mathematics,75.1,4.8,7.0,0,68.2,D,True,75-85%
+S1176,Student 176,Female,4,Mathematics,73.3,9.9,7.6,0,73.7,C,True,60-75%
+S1006,Student 006,Male,2,Physics,68.0,11.9,7.5,0,77.5,C,True,60-75%
+S1083,Student 083,Male,3,English,77.6,6.4,8.1,0,73.2,C,True,75-85%
+S1194,Student 194,Male,1,English,76.3,8.8,7.7,1,71.3,C,True,75-85%
+S1011,Student 011,Female,6,English,45.8,0.5,7.4,0,58.2,F,False,<60%
+S1199,Student 199,Female,4,English,61.6,8.7,9.2,0,87.0,B,True,60-75%
+S1155,Student 155,Female,2,Mathematics,73.4,13.9,6.3,0,80.8,B,True,60-75%
+S1048,Student 048,Female,1,Physics,95.8,8.5,6.8,1,85.3,B,True,85%+
+S1104,Student 104,Male,1,Computer Science,75.1,7.2,8.2,0,84.0,B,True,75-85%
+S1090,Student 090,Male,4,Computer Science,69.6,4.3,6.0,0,59.0,F,False,60-75%
+S1153,Student 153,Female,3,English,71.8,3.9,7.4,1,64.0,D,True,60-75%
+S1018,Student 018,Female,3,Mathematics,70.9,5.8,7.4,0,68.7,D,True,60-75%
+S1128,Student 128,Female,4,Mathematics,85.5,10.8,7.5,0,70.5,C,True,85%+
+S1083,Student 083,Male,3,Physics,77.6,6.4,8.1,0,68.5,D,True,75-85%
+S1016,Student 016,Female,3,Physics,69.4,9.0,7.6,0,76.3,C,True,60-75%
+S1157,Student 157,Female,2,Computer Science,58.4,2.2,6.3,0,56.4,F,False,<60%
+S1216,Student 216,Male,2,English,68.0,11.2,6.2,0,83.5,B,True,60-75%
+S1191,Student 191,Male,6,Mathematics,68.2,4.6,8.3,1,58.4,F,False,60-75%
+S1116,Student 116,Male,5,Mathematics,58.2,1.4,7.6,1,66.1,D,True,<60%
+S1117,Student 117,Male,4,Computer Science,64.5,3.1,6.9,0,65.3,D,True,60-75%
+S1181,Student 181,Male,2,Mathematics,96.2,10.6,6.2,0,79.8,C,True,85%+
+S1062,Student 062,Female,1,Physics,87.6,13.8,6.8,0,82.1,B,True,85%+
+S1016,Student 016,Female,3,English,69.4,9.0,7.6,0,71.1,C,True,60-75%
+S1078,Student 078,Male,6,English,84.0,3.2,8.4,0,74.2,C,True,75-85%
+S1146,Student 146,Female,2,English,72.1,7.3,7.6,1,72.5,C,True,60-75%
+S1024,Student 024,Male,6,English,69.3,3.9,6.7,0,66.5,D,True,60-75%
+S1200,Student 200,Female,6,Computer Science,75.1,10.2,5.9,0,84.2,B,True,75-85%
+S1038,Student 038,Female,1,Computer Science,75.1,7.2,5.2,1,68.3,D,True,75-85%
+S1235,Student 235,Male,6,English,55.6,0.5,7.0,0,68.8,D,True,<60%
+S1046,Student 046,Male,2,Mathematics,78.4,3.7,4.0,0,73.7,C,True,75-85%
+S1161,Student 161,Female,5,English,93.0,15.8,7.4,0,89.0,B,True,85%+
+S1158,Student 158,Male,2,Mathematics,50.8,6.0,5.8,0,63.1,D,True,<60%
+S1001,Student 001,Male,2,English,76.6,10.9,7.5,1,69.9,D,True,75-85%
+S1172,Student 172,Male,4,Mathematics,73.0,8.6,7.0,0,72.1,C,True,60-75%
+S1017,Student 017,Male,1,Mathematics,90.6,8.4,5.6,0,85.1,B,True,85%+
+S1049,Student 049,Male,6,Mathematics,75.3,10.3,5.1,0,81.8,B,True,75-85%
+S1222,Student 222,Male,4,English,100.0,8.1,7.8,0,86.1,B,True,85%+
+S1095,Student 095,Female,1,English,58.6,11.6,6.7,0,89.4,B,True,<60%
+S1036,Student 036,Female,1,Computer Science,79.8,11.1,7.9,0,95.0,A,True,75-85%
+S1185,Student 185,Male,4,Computer Science,57.7,7.9,5.6,0,70.2,C,True,<60%
+S1001,Student 001,Male,2,Computer Science,75.1,8.3,7.0,1,76.65,C,True,75-85%
+S1044,Student 044,Female,5,Physics,52.6,5.5,8.6,1,54.7,F,False,<60%
+S1217,Student 217,Female,5,Computer Science,61.6,2.6,6.4,0,65.9,D,True,60-75%
+S1154,Student 154,Male,3,Computer Science,74.6,3.1,7.2,0,63.4,D,True,60-75%
+S1226,Student 226,Male,4,Mathematics,75.1,7.3,7.2,0,63.9,D,True,75-85%
+S1027,Student 027,Female,4,Mathematics,44.7,8.3,5.1,0,42.6,F,False,<60%
+S1039,Student 039,Female,3,English,63.6,4.8,7.0,0,64.5,D,True,60-75%
+S1198,Student 198,Male,1,Physics,100.0,3.6,5.7,0,86.9,B,True,85%+
+S1203,Student 203,Male,6,English,63.0,0.8,6.0,0,51.9,F,False,60-75%
+S1125,Student 125,Female,5,Physics,83.9,9.4,8.1,0,76.3,C,True,75-85%
+S1230,Student 230,Female,3,Mathematics,63.6,7.6,6.3,0,76.1,C,True,60-75%
+S1038,Student 038,Female,1,Mathematics,64.3,7.2,5.2,1,52.9,F,False,60-75%
+S1217,Student 217,Female,5,English,61.6,2.6,6.4,0,61.1,D,True,60-75%
+S1135,Student 135,Male,5,Physics,80.1,5.5,7.1,0,71.2,C,True,75-85%
+S1230,Student 230,Female,3,Physics,63.6,7.6,6.3,0,56.4,F,False,60-75%
+S1219,Student 219,Male,1,English,73.6,12.0,5.5,1,81.0,B,True,60-75%
+S1105,Student 105,Male,3,English,92.3,5.5,6.3,1,84.5,B,True,85%+
+S1224,Student 224,Male,2,Computer Science,92.6,11.7,6.8,0,76.65,C,True,85%+
+S1195,Student 195,Female,4,Mathematics,53.8,5.3,7.6,0,61.2,D,True,<60%
+S1108,Student 108,Female,1,English,89.2,13.1,8.6,0,80.0,B,True,85%+
+S1118,Student 118,Male,5,English,69.9,2.5,6.6,0,71.0,C,True,60-75%
+S1024,Student 024,Male,6,Computer Science,69.3,3.9,6.7,0,79.0,C,True,60-75%
+S1221,Student 221,Female,4,English,89.2,7.9,6.2,1,81.2,B,True,85%+
+S1195,Student 195,Female,4,English,53.8,5.3,7.6,0,67.9,D,True,<60%
+S1100,Student 100,Male,1,Computer Science,81.3,9.7,6.9,0,69.9,D,True,75-85%
+S1220,Student 220,Female,1,English,84.0,14.4,6.3,1,81.4,B,True,75-85%
+S1163,Student 163,Female,6,Mathematics,70.1,11.3,7.8,0,90.4,A,True,60-75%
+S1201,Student 201,Male,5,Computer Science,79.8,5.7,7.8,0,78.1,C,True,75-85%
+S1153,Student 153,Female,3,Mathematics,71.8,3.9,7.4,1,62.5,D,True,60-75%
+S1210,Student 210,Male,5,Computer Science,74.4,2.6,6.7,1,76.5,C,True,60-75%
+S1199,Student 199,Female,4,Computer Science,61.6,8.7,9.2,0,72.7,C,True,60-75%
+S1012,Student 012,Male,6,English,74.7,7.6,6.2,1,81.3,B,True,60-75%
+S1112,Student 112,Female,6,Mathematics,64.2,4.9,8.7,0,70.2,C,True,60-75%
+S1227,Student 227,Female,1,Mathematics,83.0,9.2,6.1,1,88.7,B,True,75-85%
+S1187,Student 187,Female,4,Computer Science,81.1,3.3,6.7,1,68.5,D,True,75-85%
+S1104,Student 104,Male,1,Mathematics,83.5,7.2,8.2,0,83.5,B,True,75-85%
+S1182,Student 182,Male,5,Physics,72.3,12.6,8.4,0,74.8,C,True,60-75%
+S1180,Student 180,Male,2,Physics,75.1,7.8,7.2,0,67.1,D,True,75-85%
+S1148,Student 148,Male,3,English,86.2,8.5,7.4,1,76.7,C,True,85%+
+S1107,Student 107,Female,5,Computer Science,75.1,14.0,5.5,0,84.7,B,True,75-85%
+S1037,Student 037,Female,6,English,62.7,3.6,7.4,0,62.4,D,True,60-75%
+S1120,Student 120,Male,4,Mathematics,63.6,4.6,6.9,0,56.2,F,False,60-75%
+S1054,Student 054,Male,2,Mathematics,61.7,9.4,6.0,0,67.5,D,True,60-75%
+S1152,Student 152,Male,2,Mathematics,71.1,4.0,5.5,1,63.5,D,True,60-75%
+S1164,Student 164,Female,3,Physics,86.2,8.7,5.7,0,81.8,B,True,85%+
+S1197,Student 197,Male,4,English,79.7,8.4,8.1,0,88.9,B,True,75-85%
+S1208,Student 208,Male,4,Mathematics,100.0,14.9,6.9,0,97.0,A,True,85%+
+S1179,Student 179,Male,1,Computer Science,80.7,10.5,5.1,0,78.7,C,True,75-85%
+S1098,Student 098,Female,4,English,73.8,13.3,5.2,0,81.8,B,True,60-75%
+S1094,Student 094,Female,1,English,43.3,9.3,7.8,0,73.2,C,True,<60%
+S1009,Student 009,Female,5,Mathematics,76.9,8.7,5.9,0,70.0,C,True,75-85%
+S1062,Student 062,Female,1,English,87.6,13.8,6.8,0,94.3,A,True,85%+
+S1037,Student 037,Female,6,Mathematics,62.7,3.6,7.4,0,70.5,C,True,60-75%
+S1213,Student 213,Female,6,Physics,83.5,0.5,7.6,0,48.5,F,False,75-85%
+S1172,Student 172,Male,4,Computer Science,73.0,8.6,7.0,0,70.4,C,True,60-75%
+S1014,Student 014,Male,4,Physics,75.1,10.2,6.9,0,72.2,C,True,75-85%
+S1064,Student 064,Male,2,Physics,49.9,2.7,5.4,0,39.5,F,False,<60%
+S1003,Student 003,Male,2,English,47.5,7.3,10.0,0,74.8,C,True,<60%
+S1092,Student 092,Male,3,Computer Science,40.8,7.1,8.0,0,69.1,D,True,<60%
+S1144,Student 144,Male,3,Computer Science,89.5,13.6,8.9,0,85.2,B,True,85%+
+S1208,Student 208,Male,4,Computer Science,100.0,14.9,6.9,0,93.5,A,True,85%+
+S1218,Student 218,Female,4,Computer Science,56.2,7.9,6.6,1,71.3,C,True,<60%
+S1023,Student 023,Male,6,Physics,77.3,9.9,6.5,0,59.2,F,False,75-85%
+S1131,Student 131,Female,6,Computer Science,69.8,12.7,5.6,0,91.0,A,True,60-75%
+S1058,Student 058,Male,1,Physics,68.3,6.6,7.5,1,70.6,C,True,60-75%
+S1175,Student 175,Female,4,Physics,82.7,9.9,7.1,0,66.2,D,True,75-85%
+S1151,Student 151,Male,5,Mathematics,72.0,3.7,8.0,0,60.7,D,True,60-75%
+S1045,Student 045,Male,2,English,66.1,7.3,8.3,1,59.6,F,False,60-75%
+S1161,Student 161,Female,5,Computer Science,93.0,15.8,7.4,0,97.0,A,True,85%+
+S1071,Student 071,Female,5,Computer Science,82.3,16.5,7.3,0,83.7,B,True,75-85%
+S1048,Student 048,Female,1,English,95.8,8.5,6.8,1,86.9,B,True,85%+
+S1009,Student 009,Female,5,Computer Science,76.9,8.7,5.9,0,64.9,D,True,75-85%
+S1148,Student 148,Male,3,Mathematics,86.2,8.5,7.4,1,73.3,C,True,85%+
+S1147,Student 147,Female,3,Mathematics,71.0,11.8,7.1,1,67.0,D,True,60-75%
+S1144,Student 144,Male,3,English,89.5,13.6,8.9,0,90.7,A,True,85%+
+S1183,Student 183,Male,1,English,86.7,10.1,6.7,0,71.8,C,True,85%+
+S1237,Student 237,Female,4,Computer Science,83.1,10.0,7.4,0,74.4,C,True,75-85%
+S1180,Student 180,Male,2,Computer Science,74.2,7.8,7.2,0,62.9,D,True,60-75%
+S1109,Student 109,Female,6,Physics,75.1,8.3,7.0,0,69.3,D,True,75-85%
+S1224,Student 224,Male,2,Physics,92.6,11.7,6.8,0,84.4,B,True,85%+
+S1086,Student 086,Female,2,Physics,88.9,11.6,6.8,0,78.8,C,True,85%+
+S1187,Student 187,Female,4,Mathematics,81.1,3.3,6.7,1,65.1,D,True,75-85%
+S1124,Student 124,Female,1,Mathematics,66.9,6.5,7.4,0,61.0,D,True,60-75%
+S1107,Student 107,Female,5,English,79.5,8.3,5.5,0,84.0,B,True,75-85%
+S1129,Student 129,Female,6,Computer Science,84.7,8.1,8.1,0,97.0,A,True,75-85%
+S1144,Student 144,Male,3,Mathematics,89.5,13.6,8.9,0,86.3,B,True,85%+
+S1210,Student 210,Male,5,English,74.4,2.6,6.7,1,69.5,D,True,60-75%
+S1198,Student 198,Male,1,Mathematics,100.0,3.6,5.7,0,77.5,C,True,85%+
+S1130,Student 130,Male,6,Computer Science,81.1,9.1,7.0,0,75.4,C,True,75-85%
+S1040,Student 040,Male,4,Physics,82.4,9.8,7.4,0,82.5,B,True,75-85%
+S1054,Student 054,Male,2,Physics,61.7,9.4,6.0,0,70.4,C,True,60-75%
+S1161,Student 161,Female,5,Physics,93.0,15.8,7.4,0,79.7,C,True,85%+
+S1123,Student 123,Female,5,Mathematics,46.1,0.5,9.0,0,46.1,F,False,<60%
+S1184,Student 184,Female,2,Mathematics,93.8,11.7,4.9,0,70.5,C,True,85%+
+S1203,Student 203,Male,6,Mathematics,63.0,0.8,6.0,0,37.2,F,False,60-75%
+S1199,Student 199,Female,4,Physics,61.6,8.7,9.2,0,61.2,D,True,60-75%
+S1007,Student 007,Male,3,Physics,72.8,8.7,7.5,0,56.0,F,False,60-75%
+S1176,Student 176,Female,4,Physics,73.3,9.9,7.6,0,69.8,D,True,60-75%
+S1033,Student 033,Female,6,English,62.3,8.3,8.4,0,80.2,B,True,60-75%
+S1022,Student 022,Female,4,English,69.5,6.1,6.4,0,68.8,D,True,60-75%
+S1036,Student 036,Female,1,English,79.8,11.1,7.9,0,86.4,B,True,75-85%
+S1140,Student 140,Female,1,English,79.4,6.6,6.8,0,80.2,B,True,75-85%
+S1130,Student 130,Male,6,Mathematics,81.1,9.1,7.0,0,84.6,B,True,75-85%
+S1158,Student 158,Male,2,Computer Science,50.8,6.0,5.8,0,53.7,F,False,<60%
+S1163,Student 163,Female,6,Physics,70.1,11.3,7.8,0,64.9,D,True,60-75%
+S1041,Student 041,Female,3,English,57.2,4.3,7.6,0,65.2,D,True,<60%
+S1027,Student 027,Female,4,English,44.7,0.5,5.1,0,41.4,F,False,<60%
+S1165,Student 165,Male,5,English,70.4,7.4,6.4,1,70.7,C,True,60-75%
+S1220,Student 220,Female,1,Mathematics,84.0,14.4,6.3,1,84.7,B,True,75-85%
+S1162,Student 162,Male,6,Computer Science,77.0,9.6,5.7,0,89.6,B,True,75-85%
+S1167,Student 167,Male,3,English,81.7,10.7,8.5,0,97.0,A,True,75-85%
+S1009,Student 009,Female,5,English,75.1,8.7,5.9,0,78.6,C,True,75-85%
+S1061,Student 061,Male,5,English,90.6,8.4,7.7,0,78.0,C,True,85%+
+S1171,Student 171,Female,3,English,59.5,8.4,4.7,0,79.0,C,True,<60%
+S1145,Student 145,Female,4,Computer Science,83.4,13.9,7.5,0,88.1,B,True,75-85%
+S1130,Student 130,Male,6,English,81.1,9.1,7.0,0,83.3,B,True,75-85%
+S1017,Student 017,Male,1,English,75.1,8.4,5.6,0,88.6,B,True,75-85%
+S1147,Student 147,Female,3,Physics,71.0,11.8,7.0,1,71.4,C,True,60-75%
+S1223,Student 223,Male,2,English,75.1,6.7,7.9,0,84.0,B,True,75-85%
+S1030,Student 030,Male,2,Computer Science,75.1,13.3,7.4,0,94.7,A,True,75-85%
+S1028,Student 028,Female,2,Physics,75.1,10.1,7.9,1,88.0,B,True,75-85%
+S1074,Student 074,Female,2,English,56.6,0.5,7.6,0,65.5,D,True,<60%
+S1202,Student 202,Male,1,Physics,66.5,8.3,5.1,0,66.0,D,True,60-75%
+S1017,Student 017,Male,1,Computer Science,90.6,8.4,7.0,0,74.8,C,True,85%+
+S1113,Student 113,Female,2,Mathematics,88.4,14.5,6.7,1,85.3,B,True,85%+
+S1212,Student 212,Male,5,Computer Science,72.0,8.1,6.1,0,59.0,F,False,60-75%
+S1233,Student 233,Male,5,Mathematics,81.9,7.9,7.8,0,74.8,C,True,75-85%
+S1123,Student 123,Female,5,English,46.1,0.5,9.0,0,50.5,F,False,<60%
+S1128,Student 128,Female,4,Computer Science,85.5,10.8,7.5,0,83.5,B,True,85%+
+S1192,Student 192,Female,4,Computer Science,89.8,11.2,6.8,0,85.8,B,True,85%+
+S1134,Student 134,Female,3,Physics,88.8,15.8,5.1,0,82.7,B,True,85%+
+S1232,Student 232,Female,4,English,49.5,1.0,7.2,0,67.9,D,True,<60%
+S1097,Student 097,Female,6,English,84.1,8.9,6.0,0,84.6,B,True,75-85%
+S1234,Student 234,Male,5,Mathematics,76.6,11.1,5.3,0,74.4,C,True,75-85%
+S1042,Student 042,Male,1,English,71.7,10.0,7.2,0,89.2,B,True,60-75%
+S1197,Student 197,Male,4,Computer Science,79.7,8.4,8.1,0,80.9,B,True,75-85%
+S1078,Student 078,Male,6,Physics,84.0,3.2,8.4,0,66.7,D,True,75-85%
+S1169,Student 169,Female,6,Computer Science,61.0,10.4,6.8,0,78.8,C,True,60-75%
+S1171,Student 171,Female,3,Physics,59.5,8.4,4.7,0,69.3,D,True,<60%
+S1150,Student 150,Female,3,English,67.3,4.3,6.1,1,54.0,F,False,60-75%
+S1230,Student 230,Female,3,Computer Science,75.1,7.6,6.3,0,79.9,C,True,75-85%
+S1119,Student 119,Female,4,Physics,50.8,0.5,8.6,0,61.2,D,True,<60%
+S1019,Student 019,Male,6,Physics,43.0,3.6,9.1,0,57.1,F,False,<60%
+S1025,Student 025,Male,2,English,79.3,9.7,6.6,0,75.6,C,True,75-85%
+S1148,Student 148,Male,3,Computer Science,86.2,8.5,7.4,1,66.4,D,True,85%+
+S1153,Student 153,Female,3,Computer Science,71.8,8.3,7.4,1,65.2,D,True,60-75%
+S1043,Student 043,Male,2,Physics,83.6,9.1,7.3,0,75.7,C,True,75-85%
+S1137,Student 137,Male,2,Physics,95.5,6.3,7.0,0,70.8,C,True,85%+
+S1145,Student 145,Female,4,Physics,83.4,13.9,7.5,0,79.3,C,True,75-85%
+S1225,Student 225,Female,1,Mathematics,70.2,3.8,6.6,1,42.6,F,False,60-75%
+S1205,Student 205,Female,2,English,77.9,9.7,6.7,0,74.6,C,True,75-85%
+S1069,Student 069,Female,4,English,73.5,5.9,6.4,1,69.8,D,True,60-75%
+S1233,Student 233,Male,5,Physics,81.9,7.9,7.8,0,72.0,C,True,75-85%
+S1108,Student 108,Female,1,Physics,89.2,13.1,8.6,0,88.1,B,True,85%+
+S1026,Student 026,Female,3,Computer Science,68.6,2.5,8.0,1,60.5,D,True,60-75%
+S1160,Student 160,Male,6,Computer Science,55.1,3.2,5.8,0,65.4,D,True,<60%
+S1238,Student 238,Male,3,English,71.9,6.9,7.0,0,78.6,C,True,60-75%
+S1180,Student 180,Male,2,English,75.1,8.3,7.0,0,78.6,C,True,75-85%
+S1157,Student 157,Female,2,English,58.4,2.2,6.3,0,64.3,D,True,<60%
+S1140,Student 140,Female,1,Computer Science,79.4,6.6,6.8,0,77.1,C,True,75-85%
+S1109,Student 109,Female,6,English,65.0,3.2,6.8,0,75.8,C,True,60-75%
+S1166,Student 166,Female,2,Computer Science,76.2,7.5,6.3,0,74.5,C,True,75-85%
+S1101,Student 101,Male,1,English,79.0,8.4,6.5,0,94.5,A,True,75-85%
+S1077,Student 077,Female,5,Computer Science,84.8,7.1,5.3,0,67.4,D,True,75-85%
+S1209,Student 209,Female,3,English,70.0,8.0,8.5,0,74.2,C,True,60-75%
+S1098,Student 098,Female,4,Computer Science,73.8,13.3,5.2,0,75.0,C,True,60-75%
+S1086,Student 086,Female,2,Mathematics,88.9,11.6,6.8,0,77.4,C,True,85%+
+S1003,Student 003,Male,2,Physics,47.5,8.3,10.0,0,60.7,D,True,<60%
+S1219,Student 219,Male,1,Computer Science,73.6,12.0,5.5,1,72.8,C,True,60-75%
+S1160,Student 160,Male,6,Mathematics,55.1,3.2,5.8,0,61.7,D,True,<60%
+S1045,Student 045,Male,2,Computer Science,66.1,7.3,8.3,1,55.2,F,False,60-75%
+S1036,Student 036,Female,1,Mathematics,79.8,11.1,7.9,0,82.3,B,True,75-85%
+S1061,Student 061,Male,5,Computer Science,90.6,8.4,7.7,0,86.1,B,True,85%+
+S1171,Student 171,Female,3,Mathematics,59.5,8.4,4.7,0,64.4,D,True,<60%
+S1175,Student 175,Female,4,Computer Science,75.1,9.9,7.1,0,68.6,D,True,75-85%
+S1142,Student 142,Male,3,English,81.0,10.9,5.4,0,75.8,C,True,75-85%
+S1111,Student 111,Female,5,English,81.3,9.5,9.6,0,88.3,B,True,75-85%
+S1162,Student 162,Male,6,English,77.0,9.6,5.7,0,87.4,B,True,75-85%
+S1196,Student 196,Female,5,English,69.7,5.9,7.3,0,65.0,D,True,60-75%
+S1014,Student 014,Male,4,English,75.6,10.2,6.9,0,79.8,C,True,75-85%
+S1096,Student 096,Male,3,Mathematics,83.6,11.7,6.0,0,72.2,C,True,75-85%
+S1084,Student 084,Female,2,Computer Science,88.2,10.5,7.0,0,92.7,A,True,85%+
+S1001,Student 001,Male,2,Physics,76.6,10.9,7.5,1,74.5,C,True,75-85%
+S1023,Student 023,Male,6,English,75.1,9.9,6.5,0,87.4,B,True,75-85%
+S1095,Student 095,Female,1,Computer Science,58.6,11.6,6.7,0,71.2,C,True,<60%
+S1211,Student 211,Male,6,Computer Science,61.5,4.8,5.0,0,73.0,C,True,60-75%
+S1221,Student 221,Female,4,Physics,89.2,7.9,6.2,1,71.7,C,True,85%+
+S1074,Student 074,Female,2,Computer Science,56.6,0.5,7.6,0,46.4,F,False,<60%
+S1131,Student 131,Female,6,English,69.8,12.7,5.6,0,80.5,B,True,60-75%
+S1207,Student 207,Female,3,Mathematics,74.3,8.3,7.3,0,76.4,C,True,60-75%
+S1153,Student 153,Female,3,Physics,71.8,3.9,7.4,1,53.7,F,False,60-75%
+S1075,Student 075,Female,6,English,77.6,6.4,6.5,0,90.9,A,True,75-85%
+S1158,Student 158,Male,2,Physics,50.8,6.0,5.8,0,67.9,D,True,<60%
+S1047,Student 047,Female,6,English,72.5,3.2,6.7,0,70.5,C,True,60-75%
+S1103,Student 103,Female,1,English,84.1,14.5,5.6,0,87.9,B,True,75-85%
+S1218,Student 218,Female,4,Mathematics,56.2,7.9,6.6,1,51.8,F,False,<60%
+S1005,Student 005,Female,3,Mathematics,69.5,8.3,6.1,1,74.4,C,True,60-75%
+S1049,Student 049,Male,6,English,75.3,10.3,5.1,0,77.0,C,True,75-85%
+S1163,Student 163,Female,6,Computer Science,70.1,11.3,7.8,0,80.6,B,True,60-75%
+S1149,Student 149,Female,4,English,75.1,10.3,7.9,1,66.8,D,True,75-85%
+S1133,Student 133,Male,5,Computer Science,59.4,4.8,5.4,0,61.5,D,True,<60%
+S1019,Student 019,Male,6,English,43.0,3.6,9.1,0,52.7,F,False,<60%
+S1067,Student 067,Male,3,Computer Science,73.9,6.6,6.8,0,63.2,D,True,60-75%
+S1006,Student 006,Male,2,English,68.0,11.9,7.5,0,88.3,B,True,60-75%
+S1204,Student 204,Female,6,Computer Science,85.7,8.1,8.7,0,91.3,A,True,85%+
+S1099,Student 099,Female,6,Mathematics,67.7,12.2,7.3,0,75.8,C,True,60-75%
+S1085,Student 085,Female,6,English,72.5,3.5,6.8,0,57.8,F,False,60-75%
+S1008,Student 008,Male,4,English,83.0,11.7,6.4,1,78.1,C,True,75-85%
+S1094,Student 094,Female,1,Computer Science,43.3,9.3,7.8,0,70.0,C,True,<60%
+S1167,Student 167,Male,3,Physics,81.7,10.7,8.5,0,74.4,C,True,75-85%
+S1023,Student 023,Male,6,Computer Science,77.3,9.9,6.5,0,80.2,B,True,75-85%
+S1048,Student 048,Female,1,Mathematics,95.8,8.5,6.8,1,66.7,D,True,85%+
+S1033,Student 033,Female,6,Mathematics,62.3,11.8,8.4,0,77.1,C,True,60-75%
+S1060,Student 060,Female,1,English,86.9,8.3,9.0,0,77.1,C,True,85%+
+S1201,Student 201,Male,5,Mathematics,79.8,5.7,7.8,0,80.4,B,True,75-85%
+S1135,Student 135,Male,5,Mathematics,80.1,5.5,7.1,0,64.7,D,True,75-85%
+S1028,Student 028,Female,2,Mathematics,70.7,10.1,7.9,1,65.8,D,True,60-75%
+S1133,Student 133,Male,5,English,59.4,4.8,5.4,0,68.3,D,True,<60%
+S1231,Student 231,Female,5,Mathematics,71.6,12.3,5.7,0,81.6,B,True,60-75%
+S1010,Student 010,Female,4,Computer Science,86.8,10.8,9.5,0,82.0,B,True,85%+
+S1053,Student 053,Male,1,English,81.1,12.1,7.4,1,87.8,B,True,75-85%
+S1139,Student 139,Male,1,Physics,75.5,9.3,6.8,0,72.7,C,True,75-85%
+S1049,Student 049,Male,6,Physics,75.3,10.3,5.1,0,84.4,B,True,75-85%
+S1179,Student 179,Male,1,Physics,75.1,10.5,5.1,0,76.1,C,True,75-85%
+S1195,Student 195,Female,4,Computer Science,53.8,5.3,7.6,0,57.8,F,False,<60%
+S1152,Student 152,Male,2,Physics,75.1,4.0,5.5,1,63.6,D,True,75-85%
+S1113,Student 113,Female,2,Computer Science,88.4,14.5,6.7,1,88.2,B,True,85%+
+S1019,Student 019,Male,6,Computer Science,43.0,3.6,9.1,0,60.3,D,True,<60%
+S1139,Student 139,Male,1,Mathematics,75.5,9.3,6.8,0,84.6,B,True,75-85%
+S1063,Student 063,Male,2,Mathematics,77.9,0.5,7.6,0,55.4,F,False,75-85%
+S1232,Student 232,Female,4,Physics,49.5,1.0,7.2,0,45.5,F,False,<60%
+S1168,Student 168,Male,4,Computer Science,82.6,7.5,7.4,1,78.4,C,True,75-85%
+S1129,Student 129,Female,6,Mathematics,84.7,8.1,8.1,0,74.9,C,True,75-85%
+S1227,Student 227,Female,1,English,83.0,9.2,6.1,1,80.9,B,True,75-85%
+S1041,Student 041,Female,3,Computer Science,57.2,4.3,7.6,0,76.65,C,True,<60%
+S1119,Student 119,Female,4,English,50.8,0.5,8.6,0,56.5,F,False,<60%
+S1065,Student 065,Male,5,Mathematics,64.3,2.8,8.3,0,55.1,F,False,60-75%
+S1093,Student 093,Female,2,English,76.6,8.6,7.7,0,80.7,B,True,75-85%
+S1015,Student 015,Female,2,Mathematics,78.8,11.6,6.7,0,77.1,C,True,75-85%
+S1157,Student 157,Female,2,Mathematics,58.4,2.2,6.3,0,58.6,F,False,<60%
+S1041,Student 041,Female,3,Mathematics,57.2,4.3,7.6,0,64.9,D,True,<60%
+S1013,Student 013,Male,5,Computer Science,65.6,9.6,8.0,1,69.2,D,True,60-75%
+S1140,Student 140,Female,1,Physics,79.4,6.6,6.8,0,69.5,D,True,75-85%
+S1188,Student 188,Female,6,Mathematics,68.7,7.2,6.8,0,58.9,F,False,60-75%
+S1044,Student 044,Female,5,English,52.6,5.5,8.6,1,66.9,D,True,<60%
+S1217,Student 217,Female,5,Mathematics,61.6,2.6,6.4,0,48.1,F,False,60-75%
+S1072,Student 072,Female,3,English,72.8,9.7,7.7,0,68.2,D,True,60-75%
+S1053,Student 053,Male,1,Mathematics,81.1,12.1,7.4,1,84.8,B,True,75-85%
+S1098,Student 098,Female,4,Physics,73.8,13.3,5.2,0,74.5,C,True,60-75%
+S1029,Student 029,Female,2,English,69.6,9.5,6.6,1,80.6,B,True,60-75%
+S1240,Student 240,Female,4,Computer Science,100.0,17.3,5.6,0,97.0,A,True,85%+
+S1005,Student 005,Female,3,English,69.5,12.0,6.1,1,78.4,C,True,60-75%
+S1056,Student 056,Male,1,Physics,82.2,11.3,8.6,0,69.3,D,True,75-85%
+S1222,Student 222,Male,4,Computer Science,100.0,8.1,7.8,0,74.4,C,True,85%+
+S1012,Student 012,Male,6,Physics,74.7,7.6,6.2,1,56.1,F,False,60-75%
+S1007,Student 007,Male,3,English,72.8,8.7,7.5,0,90.2,A,True,60-75%
+S1222,Student 222,Male,4,Physics,100.0,8.1,7.8,0,64.7,D,True,85%+
+S1216,Student 216,Male,2,Physics,68.0,11.2,6.2,0,83.0,B,True,60-75%
+S1092,Student 092,Male,3,Mathematics,40.8,7.1,8.0,0,81.6,B,True,<60%
+S1096,Student 096,Male,3,English,83.6,11.7,6.0,0,77.9,C,True,75-85%
+S1143,Student 143,Male,1,English,72.9,8.2,6.6,0,71.4,C,True,60-75%
+S1030,Student 030,Male,2,Physics,94.8,13.3,7.0,0,90.6,A,True,85%+
+S1202,Student 202,Female,1,Mathematics,66.5,2.1,5.1,0,62.3,D,True,60-75%
+S1162,Student 162,Male,6,Mathematics,77.0,9.6,5.7,0,84.7,B,True,75-85%
+S1076,Student 076,Female,4,Computer Science,76.1,8.3,9.5,0,62.8,D,True,75-85%
+S1010,Student 010,Female,4,English,86.8,10.8,9.5,0,85.9,B,True,85%+
+S1162,Student 162,Male,6,Physics,77.0,9.6,5.7,0,73.8,C,True,75-85%
+S1223,Student 223,Male,2,Computer Science,74.6,6.7,7.9,0,93.0,A,True,60-75%
+S1237,Student 237,Female,4,Physics,83.1,10.0,7.4,0,83.0,B,True,75-85%
+S1102,Student 102,Male,6,English,97.3,5.9,7.0,0,93.2,A,True,85%+
+S1052,Student 052,Female,1,English,65.7,8.4,7.0,0,79.5,C,True,60-75%
+S1106,Student 106,Male,6,Mathematics,80.5,8.4,7.4,0,77.6,C,True,75-85%
+S1086,Student 086,Female,2,Computer Science,88.9,11.6,6.8,0,92.6,A,True,85%+
+S1150,Student 150,Female,3,Physics,67.3,4.3,6.1,1,62.1,D,True,60-75%
+S1002,Student 002,Female,5,Mathematics,85.0,8.3,7.7,0,89.4,B,True,75-85%
+S1189,Student 189,Male,6,English,59.4,5.3,6.5,0,74.5,C,True,<60%
+S1233,Student 233,Male,5,English,81.9,7.9,7.8,0,91.1,A,True,75-85%
+S1082,Student 082,Female,1,Computer Science,87.1,12.9,8.1,0,97.0,A,True,85%+
+S1081,Student 081,Male,4,Mathematics,70.6,8.8,9.5,1,88.4,B,True,60-75%
+S1206,Student 206,Female,5,Mathematics,95.1,5.4,7.9,0,81.8,B,True,85%+
+S1035,Student 035,Female,6,Mathematics,69.4,7.0,5.3,0,69.6,D,True,60-75%
+S1056,Student 056,Male,1,English,82.2,11.3,8.6,0,97.0,A,True,75-85%
+S1029,Student 029,Female,2,Computer Science,75.1,9.5,6.6,1,73.0,C,True,75-85%
+S1188,Student 188,Female,6,Physics,68.7,7.2,6.8,0,72.2,C,True,60-75%
+S1215,Student 215,Male,1,Physics,74.6,5.9,5.3,0,77.7,C,True,60-75%
+S1127,Student 127,Female,2,Physics,77.5,9.0,6.1,1,58.1,F,False,75-85%
+S1100,Student 100,Male,1,Physics,81.3,9.7,6.9,0,61.6,D,True,75-85%
+S1178,Student 178,Male,4,English,80.6,9.1,4.8,0,73.4,C,True,75-85%
+S1085,Student 085,Female,6,Computer Science,72.5,3.5,6.8,0,66.7,D,True,60-75%
+S1106,Student 106,Male,6,Physics,80.5,8.4,7.4,0,70.3,C,True,75-85%
+S1057,Student 057,Female,3,English,87.8,11.1,6.4,0,95.8,A,True,85%+
+S1002,Student 002,Female,5,Physics,85.0,11.1,7.7,0,83.0,B,True,75-85%
+S1014,Student 014,Male,4,Mathematics,75.6,10.2,6.9,0,70.0,C,True,75-85%
+S1076,Student 076,Female,4,Physics,76.1,2.6,9.5,0,62.3,D,True,75-85%
+S1121,Student 121,Male,4,Computer Science,86.2,4.1,9.5,0,75.4,C,True,85%+
+S1148,Student 148,Male,3,Physics,86.2,8.5,7.4,1,63.7,D,True,85%+
+S1034,Student 034,Female,5,Physics,39.3,0.5,8.1,0,41.4,F,False,<60%
+S1167,Student 167,Male,3,Mathematics,81.7,10.7,8.5,0,79.0,C,True,75-85%
+S1121,Student 121,Male,4,English,86.2,4.1,9.5,0,70.5,C,True,85%+
+S1167,Student 167,Male,3,Computer Science,81.7,10.7,8.5,0,88.1,B,True,75-85%
+S1099,Student 099,Female,6,English,67.7,12.2,7.3,0,72.6,C,True,60-75%
+S1005,Student 005,Female,3,Computer Science,69.5,12.0,6.1,1,80.3,B,True,60-75%
+S1231,Student 231,Female,5,English,71.6,8.3,5.7,0,92.3,A,True,60-75%
+S1025,Student 025,Male,2,Computer Science,79.3,9.7,6.6,0,84.6,B,True,75-85%
+S1112,Student 112,Female,6,English,64.2,4.9,8.7,0,65.0,D,True,60-75%
+S1004,Student 004,Male,5,Physics,93.1,14.7,6.8,1,82.3,B,True,85%+
+S1087,Student 087,Male,2,Computer Science,81.1,6.6,7.4,0,74.2,C,True,75-85%
+S1156,Student 156,Male,5,English,97.2,14.0,7.0,0,97.0,A,True,85%+
+S1083,Student 083,Male,3,Computer Science,77.6,6.4,8.1,0,68.6,D,True,75-85%
+S1207,Student 207,Female,3,Computer Science,74.3,10.7,7.3,0,87.8,B,True,60-75%
+S1190,Student 190,Female,1,Mathematics,72.5,10.7,8.2,0,85.2,B,True,60-75%
+S1063,Student 063,Male,2,English,77.9,0.5,7.6,0,52.8,F,False,75-85%
+S1220,Student 220,Female,1,Computer Science,84.0,14.4,6.3,1,80.4,B,True,75-85%
+S1236,Student 236,Male,5,Physics,63.9,1.7,6.8,0,41.5,F,False,60-75%
+S1202,Student 202,Male,1,Computer Science,66.5,2.1,5.1,0,63.8,D,True,60-75%
+S1031,Student 031,Male,6,Computer Science,88.1,12.1,5.8,0,83.0,B,True,85%+
+S1059,Student 059,Female,4,Mathematics,90.2,11.4,4.9,0,81.4,B,True,85%+
+S1235,Student 235,Male,6,Physics,55.6,0.5,7.0,0,45.0,F,False,<60%
+S1081,Student 081,Male,4,Computer Science,70.6,8.8,9.5,1,79.5,C,True,60-75%
+S1137,Student 137,Male,2,English,95.5,6.3,7.0,0,75.8,C,True,85%+
+S1028,Student 028,Female,2,English,70.7,10.1,7.9,1,78.2,C,True,60-75%
+S1013,Student 013,Male,5,Physics,65.6,9.6,8.0,1,67.5,D,True,60-75%
+S1022,Student 022,Female,4,Mathematics,69.5,6.1,6.4,0,51.5,F,False,60-75%
+S1074,Student 074,Female,2,Physics,56.6,0.5,7.6,0,60.4,D,True,<60%
+S1220,Student 220,Female,1,Physics,84.0,14.4,6.3,1,74.9,C,True,75-85%
+S1161,Student 161,Female,5,Mathematics,93.0,15.8,7.4,0,96.0,A,True,85%+
+S1037,Student 037,Female,6,Physics,75.1,3.6,7.4,0,66.1,D,True,75-85%
+S1192,Student 192,Female,4,Mathematics,89.8,11.2,6.8,0,75.7,C,True,85%+
+S1146,Student 146,Female,2,Physics,75.1,7.3,7.6,1,75.2,C,True,75-85%
+S1086,Student 086,Female,2,English,88.9,11.6,6.8,0,87.6,B,True,85%+
+S1174,Student 174,Male,5,Physics,97.9,13.7,7.1,1,80.4,B,True,85%+
+S1012,Student 012,Male,6,Computer Science,74.7,7.6,6.2,1,78.3,C,True,60-75%
+S1104,Student 104,Male,1,Physics,83.5,7.2,8.2,0,79.3,C,True,75-85%
+S1050,Student 050,Female,6,English,98.5,10.5,7.1,0,89.8,B,True,85%+
+S1069,Student 069,Male,4,Physics,73.5,5.9,6.4,1,75.4,C,True,60-75%
+S1182,Student 182,Male,5,Computer Science,72.3,12.6,8.4,0,80.9,B,True,60-75%
+S1131,Student 131,Female,6,Mathematics,69.8,12.7,5.6,0,79.8,C,True,60-75%
+S1184,Student 184,Female,2,Computer Science,93.8,11.7,4.9,0,80.0,B,True,85%+
+S1152,Student 152,Male,2,English,71.1,4.0,5.5,1,66.4,D,True,60-75%
+S1100,Student 100,Male,1,Mathematics,75.1,9.7,6.9,0,67.8,D,True,75-85%
+S1133,Student 133,Male,5,Physics,59.4,4.8,5.4,0,43.9,F,False,<60%
+S1088,Student 088,Female,2,Mathematics,77.3,6.0,8.5,0,68.4,D,True,75-85%
+S1219,Student 219,Male,1,Physics,73.6,12.0,5.5,1,74.7,C,True,60-75%
+S1091,Student 091,Female,6,Physics,76.9,6.8,7.9,1,63.8,D,True,75-85%
+S1215,Student 215,Male,1,Mathematics,74.6,5.9,5.3,0,71.1,C,True,60-75%
+S1227,Student 227,Female,1,Physics,83.0,9.2,6.1,1,76.5,C,True,75-85%
+S1122,Student 122,Male,5,Mathematics,75.1,8.1,7.1,1,75.8,C,True,75-85%
+S1135,Student 135,Male,5,Computer Science,80.1,8.3,7.1,0,76.4,C,True,75-85%
+S1021,Student 021,Male,1,Mathematics,72.1,9.5,6.6,0,62.2,D,True,60-75%
+S1221,Student 221,Female,4,Computer Science,89.2,7.9,6.2,1,90.8,A,True,85%+
+S1072,Student 072,Female,3,Mathematics,72.8,9.7,7.7,0,63.7,D,True,60-75%
+S1107,Student 107,Female,5,Mathematics,79.5,8.3,5.5,0,82.0,B,True,75-85%
+S1031,Student 031,Male,6,Physics,88.1,12.1,5.8,0,78.0,C,True,85%+
+S1141,Student 141,Male,3,English,79.7,7.0,9.3,1,78.1,C,True,75-85%
+S1196,Student 196,Female,5,Physics,69.7,5.9,7.3,0,59.7,F,False,60-75%
+S1103,Student 103,Female,1,Mathematics,84.1,14.5,5.6,0,65.7,D,True,75-85%

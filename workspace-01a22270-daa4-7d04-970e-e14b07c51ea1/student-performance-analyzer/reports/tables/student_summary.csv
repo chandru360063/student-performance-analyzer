@@ -1,0 +1,246 @@
+student_id,name,gender,semester,average_marks,subjects_taken,attendance_pct,study_hours_per_week,sleep_hours,lowest_subject_mark,best_subject,weakest_subject,grade,pass_all,z_score,cohort_position
+S1240,Student 240,Female,4,93.8,4,100.0,17.3,5.6,86.7,Computer Science,English,A,True,2.1,Above cohort
+S1030,Student 030,Male,2,93.32,4,89.875,13.3,7.300000000000001,90.6,English,Physics,A,True,2.05,Above cohort
+S1208,Student 208,Male,4,93.15,4,100.0,14.9,6.9,88.4,Mathematics,English,A,True,2.03,Above cohort
+S1161,Student 161,Female,5,90.42,4,93.0,15.8,7.4,79.7,Computer Science,Physics,A,True,1.76,Above cohort
+S1204,Student 204,Female,6,90.38,4,85.7,8.1,8.7,80.6,English,Physics,A,True,1.75,Above cohort
+S1004,Student 004,Male,5,88.6,4,93.1,14.7,6.8,82.3,English,Physics,B,True,1.58,Above cohort
+S1057,Student 057,Female,3,87.7,4,84.625,11.1,6.4,76.6,English,Mathematics,B,True,1.49,Above cohort
+S1136,Student 136,Female,4,87.68,4,100.0,9.4,8.2,80.5,Computer Science,Mathematics,B,True,1.48,Above cohort
+S1198,Student 198,Male,1,87.22,4,100.0,3.6,5.7,77.5,English,Mathematics,B,True,1.44,Above cohort
+S1181,Student 181,Male,2,86.8,4,96.2,10.6,6.2,79.8,English,Mathematics,B,True,1.4,Above cohort
+S1082,Student 082,Female,1,86.45,4,87.1,11.75,8.1,79.2,Computer Science,Physics,B,True,1.36,Above cohort
+S1056,Student 056,Male,1,86.38,4,82.2,11.3,8.6,69.3,English,Physics,B,True,1.35,Above cohort
+S1174,Student 174,Male,5,86.22,4,97.9,13.7,7.1,75.1,English,Mathematics,B,True,1.34,Above cohort
+S1062,Student 062,Female,1,85.52,4,87.6,13.8,6.8,79.1,English,Computer Science,B,True,1.27,Above cohort
+S1111,Student 111,Female,5,85.38,4,81.3,9.5,9.6,80.3,Computer Science,Mathematics,B,True,1.25,Above cohort
+S1144,Student 144,Male,3,85.2,4,89.5,13.6,8.9,78.6,English,Physics,B,True,1.24,Above cohort
+S1134,Student 134,Female,3,85.15,4,85.375,15.8,5.1,76.1,English,Mathematics,B,True,1.23,Above cohort
+S1097,Student 097,Female,6,85.0,4,84.1,8.9,6.0,83.7,Computer Science,Mathematics,B,True,1.22,Above cohort
+S1173,Student 173,Female,2,84.85,4,82.7,12.1,9.2,77.6,Computer Science,Mathematics,B,True,1.2,Above cohort
+S1101,Student 101,Male,1,84.8,4,78.025,8.4,6.5,71.3,English,Physics,B,True,1.2,Above cohort
+S1050,Student 050,Female,6,84.65,4,98.5,9.95,7.1,76.1,English,Physics,B,True,1.18,Above cohort
+S1167,Student 167,Male,3,84.62,4,81.7,10.7,8.5,74.4,English,Physics,B,True,1.18,Above cohort
+S1017,Student 017,Male,1,84.62,4,86.725,8.4,5.949999999999999,74.8,Physics,Computer Science,B,True,1.18,Above cohort
+S1108,Student 108,Female,1,84.36,4,85.675,13.1,8.6,76.65,Mathematics,Computer Science,B,True,1.15,Above cohort
+S1036,Student 036,Female,1,84.3,4,79.8,11.1,7.9,73.5,Computer Science,Physics,B,True,1.15,Above cohort
+S1237,Student 237,Female,4,84.22,4,83.1,10.0,7.4,74.4,Mathematics,Computer Science,B,True,1.14,Above cohort
+S1086,Student 086,Female,2,84.1,4,88.9,11.6,6.8,77.4,Computer Science,Mathematics,B,True,1.13,Above cohort
+S1059,Student 059,Female,4,83.95,4,90.2,10.625,4.9,81.4,English,Mathematics,B,True,1.11,Above cohort
+S1162,Student 162,Male,6,83.88,4,77.0,9.6,5.7,73.8,Computer Science,Physics,B,True,1.1,Above cohort
+S1227,Student 227,Female,1,83.78,4,83.0,9.2,6.1,76.5,Computer Science,Physics,B,True,1.09,Above cohort
+S1156,Student 156,Male,5,83.75,4,97.2,12.575,7.0,69.2,English,Physics,B,True,1.09,Above cohort
+S1089,Student 089,Female,4,83.75,4,85.8,10.8,7.2,73.4,Physics,English,B,True,1.09,Above cohort
+S1061,Student 061,Male,5,83.55,4,90.6,8.4,7.7,78.0,Physics,English,B,True,1.07,Above cohort
+S1223,Student 223,Male,2,83.48,4,74.725,6.7,7.9,76.0,Computer Science,Physics,B,True,1.06,Above cohort
+S1002,Student 002,Female,5,83.4,4,85.0,10.4,7.7,80.2,Mathematics,English,B,True,1.06,Above cohort
+S1051,Student 051,Female,4,83.22,4,79.6,11.4,8.4,66.7,English,Mathematics,B,True,1.04,Above cohort
+S1020,Student 020,Male,3,82.78,4,68.95,12.2,7.5,68.9,English,Physics,B,True,0.99,At cohort level
+S1081,Student 081,Male,4,82.72,4,70.6,8.8,9.5,76.8,Mathematics,Physics,B,True,0.99,At cohort level
+S1155,Student 155,Female,2,82.62,4,73.4,12.5,6.3,73.1,Computer Science,English,B,True,0.98,At cohort level
+S1071,Student 071,Female,5,82.45,4,80.5,14.45,7.225,70.5,English,Mathematics,B,True,0.96,At cohort level
+S1070,Student 070,Female,5,82.3,4,97.1,7.2,7.8,78.1,Mathematics,Physics,B,True,0.95,At cohort level
+S1107,Student 107,Female,5,82.3,4,78.4,11.15,5.5,78.5,Computer Science,Physics,B,True,0.95,At cohort level
+S1209,Student 209,Female,3,82.2,4,71.275,8.0,8.5,74.2,Computer Science,English,B,True,0.94,At cohort level
+S1113,Student 113,Female,2,82.18,4,88.4,14.5,6.7,65.6,English,Physics,B,True,0.93,At cohort level
+S1043,Student 043,Male,2,82.1,4,81.475,9.1,7.225,75.7,English,Physics,B,True,0.93,At cohort level
+S1190,Student 190,Female,1,82.05,4,72.5,10.7,8.2,74.4,English,Computer Science,B,True,0.92,At cohort level
+S1040,Student 040,Male,4,81.78,4,82.4,9.425,7.4,73.4,English,Mathematics,B,True,0.89,At cohort level
+S1104,Student 104,Male,1,81.75,4,81.4,7.2,8.2,79.3,Computer Science,Physics,B,True,0.89,At cohort level
+S1129,Student 129,Female,6,81.6,4,84.7,8.1,8.1,71.8,Computer Science,Physics,B,True,0.88,At cohort level
+S1031,Student 031,Male,6,81.5,4,88.1,12.1,5.8,78.0,English,Physics,B,True,0.87,At cohort level
+S1053,Student 053,Male,1,81.25,4,81.1,12.1,7.4,74.6,English,Physics,B,True,0.84,At cohort level
+S1231,Student 231,Female,5,81.15,4,71.6,11.3,5.7,71.1,English,Physics,B,True,0.83,At cohort level
+S1138,Student 138,Male,2,81.1,4,93.9,10.2,5.125,70.5,Computer Science,Mathematics,B,True,0.83,At cohort level
+S1049,Student 049,Male,6,80.9,4,75.3,10.3,5.1,77.0,Physics,English,B,True,0.81,At cohort level
+S1033,Student 033,Female,6,80.9,4,62.3,10.925,8.4,77.1,Physics,Mathematics,B,True,0.81,At cohort level
+S1006,Student 006,Male,2,80.65,4,68.0,11.9,7.5,77.3,English,Mathematics,B,True,0.78,At cohort level
+S1042,Student 042,Male,1,80.65,4,71.7,10.0,7.2,73.0,English,Computer Science,B,True,0.78,At cohort level
+S1220,Student 220,Female,1,80.35,4,84.0,14.4,6.3,74.9,Mathematics,Physics,B,True,0.75,At cohort level
+S1139,Student 139,Male,1,80.32,4,75.5,9.3,6.8,72.7,Mathematics,Physics,B,True,0.75,At cohort level
+S1125,Student 125,Female,5,80.3,4,83.9,9.4,8.1,71.6,English,Computer Science,B,True,0.75,At cohort level
+S1192,Student 192,Female,4,80.18,4,89.8,11.2,6.8,69.3,English,Physics,B,True,0.73,At cohort level
+S1131,Student 131,Female,6,80.1,4,69.8,12.7,5.6,69.1,Computer Science,Physics,B,True,0.73,At cohort level
+S1216,Student 216,Male,2,80.03,4,68.0,11.2,6.2,73.0,English,Computer Science,B,True,0.72,At cohort level
+S1224,Student 224,Male,2,79.86,4,92.6,11.7,6.8,76.65,Physics,Computer Science,C,True,0.7,At cohort level
+S1163,Student 163,Female,6,79.6,4,70.1,11.3,7.6,64.9,Mathematics,Physics,C,True,0.68,At cohort level
+S1093,Student 093,Female,2,79.6,4,76.6,8.6,7.7,69.3,Computer Science,Physics,C,True,0.68,At cohort level
+S1015,Student 015,Female,2,79.58,4,78.8,11.6,6.7,67.8,English,Physics,C,True,0.67,At cohort level
+S1146,Student 146,Female,2,79.53,4,72.85,7.3,7.6,72.5,Computer Science,English,C,True,0.67,At cohort level
+S1145,Student 145,Female,4,79.5,4,83.4,13.9,7.5,68.1,Computer Science,Mathematics,C,True,0.67,At cohort level
+S1103,Student 103,Female,1,79.45,4,81.85,14.5,5.6,65.7,English,Mathematics,C,True,0.66,At cohort level
+S1048,Student 048,Female,1,79.4,4,95.8,8.5,6.8,66.7,English,Mathematics,C,True,0.66,At cohort level
+S1122,Student 122,Male,5,79.35,4,82.75,8.1,7.1,75.8,Computer Science,Mathematics,C,True,0.65,At cohort level
+S1115,Student 115,Female,2,79.32,4,76.2,10.625,6.6,67.2,Computer Science,Physics,C,True,0.65,At cohort level
+S1096,Student 096,Male,3,79.18,4,83.6,11.7,6.0,72.2,Computer Science,Mathematics,C,True,0.63,At cohort level
+S1164,Student 164,Female,3,79.15,4,86.2,8.7,5.7,67.6,Computer Science,Mathematics,C,True,0.63,At cohort level
+S1016,Student 016,Female,3,78.97,4,69.4,9.0,7.6,71.1,Mathematics,English,C,True,0.61,At cohort level
+S1060,Student 060,Female,1,78.97,4,86.9,8.3,9.0,71.2,Computer Science,Physics,C,True,0.61,At cohort level
+S1234,Student 234,Male,5,78.88,4,76.6,11.1,5.3,74.4,English,Mathematics,C,True,0.6,At cohort level
+S1170,Student 170,Male,6,78.65,4,75.6,9.2,7.375,74.9,English,Physics,C,True,0.58,At cohort level
+S1197,Student 197,Male,4,78.62,4,79.7,8.375,8.1,69.1,English,Mathematics,C,True,0.58,At cohort level
+S1128,Student 128,Female,4,78.6,4,85.5,10.8,7.375,70.5,English,Mathematics,C,True,0.58,At cohort level
+S1075,Student 075,Female,6,78.53,4,76.975,6.4,6.5,69.0,English,Physics,C,True,0.57,At cohort level
+S1233,Student 233,Male,5,78.4,4,81.9,7.9,7.8,72.0,English,Physics,C,True,0.56,At cohort level
+S1087,Student 087,Male,2,78.35,4,81.1,6.6,7.4,74.2,English,Computer Science,C,True,0.55,At cohort level
+S1010,Student 010,Female,4,78.28,4,86.8,10.8,9.5,65.5,English,Mathematics,C,True,0.54,At cohort level
+S1008,Student 008,Male,4,78.18,4,83.0,10.85,6.4,74.5,Computer Science,Mathematics,C,True,0.53,At cohort level
+S1182,Student 182,Male,5,77.95,4,72.3,12.6,8.4,70.2,English,Mathematics,C,True,0.51,At cohort level
+S1084,Student 084,Female,2,77.9,4,88.2,10.5,7.0,63.3,Computer Science,Physics,C,True,0.51,At cohort level
+S1005,Student 005,Female,3,77.85,4,69.5,11.075,6.1,74.4,Computer Science,Mathematics,C,True,0.5,At cohort level
+S1179,Student 179,Male,1,77.8,4,79.3,10.5,5.1,76.1,Computer Science,Physics,C,True,0.5,At cohort level
+S1102,Student 102,Male,6,77.72,4,97.3,5.9,4.75,64.2,English,Physics,C,True,0.49,At cohort level
+S1068,Student 068,Female,4,77.65,4,75.85,7.1,6.5,64.1,English,Physics,C,True,0.48,At cohort level
+S1222,Student 222,Male,4,77.38,4,100.0,8.1,7.8,64.7,English,Physics,C,True,0.45,At cohort level
+S1178,Student 178,Male,4,77.1,4,80.6,9.1,4.8,73.4,Mathematics,English,C,True,0.43,At cohort level
+S1239,Student 239,Female,2,76.85,4,75.0,11.2,5.4,63.1,Computer Science,Mathematics,C,True,0.4,At cohort level
+S1221,Student 221,Female,4,76.85,4,89.2,7.9,6.2,63.7,Computer Science,Mathematics,C,True,0.4,At cohort level
+S1207,Student 207,Female,3,76.82,4,74.5,10.1,7.3,64.8,Computer Science,Physics,C,True,0.4,At cohort level
+S1098,Student 098,Female,4,76.8,4,73.8,13.3,5.2,74.5,English,Physics,C,True,0.4,At cohort level
+S1028,Student 028,Female,2,76.75,4,71.8,10.1,7.9,65.8,Physics,Mathematics,C,True,0.39,At cohort level
+S1079,Student 079,Male,5,76.7,4,74.4,6.5,8.5,61.5,Computer Science,Physics,C,True,0.39,At cohort level
+S1205,Student 205,Female,2,76.7,4,77.9,9.7,6.7,69.8,Computer Science,Mathematics,C,True,0.39,At cohort level
+S1052,Student 052,Female,1,76.65,4,65.7,8.4,6.4,61.4,Computer Science,Physics,C,True,0.38,At cohort level
+S1206,Student 206,Female,5,76.3,4,95.1,5.4,7.9,69.7,Mathematics,Physics,C,True,0.35,At cohort level
+S1140,Student 140,Female,1,76.28,4,79.4,6.6,6.8,69.5,English,Physics,C,True,0.35,At cohort level
+S1238,Student 238,Male,3,76.22,4,71.9,6.9,7.0,74.0,English,Physics,C,True,0.34,At cohort level
+S1184,Student 184,Female,2,76.0,4,93.8,11.7,4.9,70.5,Computer Science,Mathematics,C,True,0.32,At cohort level
+S1199,Student 199,Female,4,75.85,4,61.6,8.6,9.2,61.2,English,Physics,C,True,0.3,At cohort level
+S1135,Student 135,Male,5,75.65,4,80.1,6.2,7.1,64.7,English,Mathematics,C,True,0.28,At cohort level
+S1023,Student 023,Male,6,75.62,4,76.75,9.9,6.5,59.2,English,Physics,C,False,0.28,At cohort level
+S1130,Student 130,Male,6,75.55,4,81.1,9.1,7.0,58.9,Mathematics,Physics,C,False,0.27,At cohort level
+S1201,Student 201,Male,5,75.47,4,79.8,5.7,7.8,61.0,English,Physics,C,True,0.26,At cohort level
+S1177,Student 177,Female,5,75.47,4,80.5,10.9,8.0,61.7,Mathematics,Physics,C,True,0.26,At cohort level
+S1073,Student 073,Male,5,75.45,4,74.2,7.6,7.0,72.9,English,Physics,C,True,0.26,At cohort level
+S1069,Student 069,Male,4,75.4,1,73.5,5.9,6.4,75.4,Computer Science,Mathematics,C,True,0.26,At cohort level
+S1200,Student 200,Female,6,75.4,4,86.8,10.2,5.9,66.4,Computer Science,Mathematics,C,True,0.26,At cohort level
+S1147,Student 147,Female,3,75.22,4,71.0,11.8,7.074999999999999,67.0,English,Mathematics,C,True,0.24,At cohort level
+S1183,Student 183,Male,1,74.88,4,86.7,10.1,6.7,66.3,Mathematics,Computer Science,C,True,0.21,At cohort level
+S1137,Student 137,Male,2,74.8,4,95.5,6.3,7.0,70.8,Computer Science,Physics,C,True,0.2,At cohort level
+S1215,Student 215,Male,1,74.75,4,74.6,5.9,5.3,68.9,English,Computer Science,C,True,0.19,At cohort level
+S1025,Student 025,Male,2,74.68,4,79.3,9.7,6.6,67.6,Computer Science,Mathematics,C,True,0.19,At cohort level
+S1014,Student 014,Male,4,74.66,4,75.475,10.2,6.9,70.0,English,Mathematics,C,True,0.18,At cohort level
+S1219,Student 219,Male,1,74.58,4,73.6,12.0,5.5,69.8,English,Mathematics,C,True,0.18,At cohort level
+S1106,Student 106,Male,6,74.57,4,80.5,8.375,7.4,70.3,English,Physics,C,True,0.17,At cohort level
+S1176,Student 176,Female,4,74.15,4,73.3,9.9,7.6,69.8,English,Physics,C,True,0.13,At cohort level
+S1091,Student 091,Female,6,74.03,4,76.9,6.8,7.9,63.8,English,Physics,C,True,0.12,At cohort level
+S1226,Student 226,Male,4,73.97,4,75.1,7.3,7.2,63.9,Computer Science,Mathematics,C,True,0.11,At cohort level
+S1035,Student 035,Female,6,73.75,4,69.4,7.0,5.3,63.1,English,Physics,C,True,0.09,At cohort level
+S1105,Student 105,Male,3,73.72,4,92.3,5.5,6.3,65.6,English,Mathematics,C,True,0.09,At cohort level
+S1029,Student 029,Female,2,73.55,4,72.35,9.5,6.6,63.2,English,Mathematics,C,True,0.07,At cohort level
+S1046,Student 046,Male,2,73.27,3,78.4,3.7000000000000006,5.0,64.5,English,Computer Science,C,True,0.04,At cohort level
+S1172,Student 172,Male,4,73.2,4,73.0,8.6,7.0,70.4,English,Computer Science,C,True,0.04,At cohort level
+S1214,Student 214,Male,6,73.1,4,70.5,5.9,7.4,67.6,English,Mathematics,C,True,0.03,At cohort level
+S1012,Student 012,Male,6,72.97,4,74.7,7.6,6.2,56.1,English,Physics,C,False,0.01,At cohort level
+S1099,Student 099,Female,6,72.95,4,69.55,12.2,7.3,69.7,Mathematics,Physics,C,True,0.01,At cohort level
+S1142,Student 142,Male,3,72.82,4,81.0,10.9,5.4,64.9,Computer Science,Mathematics,C,True,-0.0,At cohort level
+S1009,Student 009,Female,5,72.78,4,76.45,8.7,5.9,64.9,English,Computer Science,C,True,-0.0,At cohort level
+S1007,Student 007,Male,3,72.78,4,72.8,8.7,7.5,56.0,English,Physics,C,False,-0.0,At cohort level
+S1169,Student 169,Female,6,72.62,4,61.0,9.875,6.8,60.0,English,Physics,C,True,-0.02,At cohort level
+S1114,Student 114,Male,6,72.53,4,70.4,6.9,6.3,70.8,English,Physics,C,True,-0.03,At cohort level
+S1054,Student 054,Male,2,72.47,4,61.7,9.4,6.0,67.5,English,Mathematics,C,True,-0.04,At cohort level
+S1092,Student 092,Male,3,72.42,4,40.8,7.1,8.0,64.6,Mathematics,Physics,C,True,-0.04,At cohort level
+S1166,Student 166,Female,2,72.25,4,76.2,7.5,6.3,65.1,English,Mathematics,C,True,-0.06,At cohort level
+S1058,Student 058,Male,1,72.25,4,68.3,6.6,7.5,60.9,Computer Science,Mathematics,C,True,-0.06,At cohort level
+S1095,Student 095,Female,1,72.18,4,58.6,11.6,6.7,63.2,English,Mathematics,C,True,-0.06,At cohort level
+S1168,Student 168,Male,4,72.18,4,82.6,7.5,7.4,65.3,Computer Science,Physics,C,True,-0.06,At cohort level
+S1080,Student 080,Male,6,72.12,4,80.6,5.375,6.1,52.4,Computer Science,Physics,C,False,-0.07,At cohort level
+S1126,Student 126,Male,4,72.1,4,54.2,8.9,6.2,60.7,English,Physics,C,True,-0.07,At cohort level
+S1003,Student 003,Male,2,71.72,4,47.5,7.55,10.0,60.7,Mathematics,Physics,C,True,-0.11,At cohort level
+S1141,Student 141,Male,3,71.62,4,79.7,7.0,9.3,65.1,English,Mathematics,C,True,-0.12,At cohort level
+S1069,Student 069,Female,4,71.5,3,73.5,5.900000000000001,6.400000000000001,67.0,Computer Science,Mathematics,C,True,-0.13,At cohort level
+S1067,Student 067,Male,3,71.42,4,73.9,6.6,6.8,63.2,Mathematics,Computer Science,C,True,-0.14,At cohort level
+S1180,Student 180,Male,2,71.35,4,74.65,7.925,7.15,62.9,English,Computer Science,C,True,-0.15,At cohort level
+S1076,Student 076,Female,4,71.35,4,76.1,4.025,9.5,62.3,English,Physics,C,True,-0.15,At cohort level
+S1088,Student 088,Female,2,71.15,4,77.3,6.0,8.5,59.4,Computer Science,Physics,C,False,-0.17,At cohort level
+S1110,Student 110,Male,6,71.08,4,64.4,7.6,7.3,62.1,English,Mathematics,C,True,-0.17,At cohort level
+S1230,Student 230,Female,3,70.42,4,66.475,7.6,6.3,56.4,Computer Science,Physics,C,False,-0.24,At cohort level
+S1171,Student 171,Female,3,70.42,4,59.5,8.4,4.7,64.4,English,Mathematics,C,True,-0.24,At cohort level
+S1078,Student 078,Male,6,70.25,4,84.0,3.2,8.4,65.4,Computer Science,Mathematics,C,True,-0.26,At cohort level
+S1148,Student 148,Male,3,70.03,4,86.2,8.5,7.4,63.7,English,Physics,C,True,-0.28,At cohort level
+S1228,Student 228,Male,4,69.78,4,71.9,3.2,5.7,57.9,Computer Science,Mathematics,D,False,-0.3,At cohort level
+S1013,Student 013,Male,5,69.68,4,65.6,9.6,8.0,67.5,Mathematics,Physics,D,True,-0.31,At cohort level
+S1175,Student 175,Female,4,69.6,4,80.8,9.9,7.1,66.2,Mathematics,Physics,D,True,-0.32,At cohort level
+S1024,Student 024,Male,6,69.53,4,69.3,3.9,6.7,65.5,Computer Science,Physics,D,True,-0.33,At cohort level
+S1191,Student 191,Male,6,69.51,4,68.2,4.6,8.3,58.4,Computer Science,Mathematics,D,False,-0.33,At cohort level
+S1127,Student 127,Female,2,69.4,4,77.5,9.0,6.1,58.1,Computer Science,Physics,D,False,-0.34,At cohort level
+S1001,Student 001,Male,2,69.39,4,76.225,10.25,7.375,56.5,Computer Science,Mathematics,D,False,-0.34,At cohort level
+S1121,Student 121,Male,4,69.15,4,86.2,4.1,9.5,64.1,Computer Science,Physics,D,True,-0.37,At cohort level
+S1094,Student 094,Female,1,69.1,4,43.3,9.3,7.8,65.5,English,Physics,D,True,-0.37,At cohort level
+S1194,Student 194,Male,1,69.03,4,76.0,8.675,7.7,61.5,Computer Science,Physics,D,True,-0.38,At cohort level
+S1229,Student 229,Male,3,69.0,4,79.3,9.6,6.0,60.3,English,Mathematics,D,True,-0.38,At cohort level
+S1151,Student 151,Male,5,68.97,4,72.775,3.7,8.0,60.7,English,Mathematics,D,True,-0.39,At cohort level
+S1149,Student 149,Female,4,68.88,4,75.1,10.3,7.9,64.5,Computer Science,Mathematics,D,True,-0.39,At cohort level
+S1143,Student 143,Male,1,68.85,4,72.9,8.2,6.6,65.6,English,Computer Science,D,True,-0.4,At cohort level
+S1100,Student 100,Male,1,68.85,4,79.75,9.7,6.9,61.6,English,Physics,D,True,-0.4,At cohort level
+S1188,Student 188,Female,6,68.72,4,68.7,7.2,6.8,58.9,Computer Science,Mathematics,D,False,-0.41,At cohort level
+S1083,Student 083,Male,3,68.72,4,77.6,6.4,8.1,64.6,English,Mathematics,D,True,-0.41,At cohort level
+S1021,Student 021,Male,1,68.62,4,72.1,9.5,6.6,62.2,Computer Science,Mathematics,D,True,-0.42,At cohort level
+S1046,Student 046,Female,2,68.6,1,78.4,3.7,4.0,68.6,English,Computer Science,D,True,-0.42,At cohort level
+S1072,Student 072,Female,3,68.58,4,72.8,9.7,7.7,63.7,Computer Science,Mathematics,D,True,-0.42,At cohort level
+S1187,Student 187,Female,4,68.38,4,81.1,3.3,6.7,64.2,English,Physics,D,True,-0.44,At cohort level
+S1112,Student 112,Female,6,68.1,4,64.2,5.75,8.7,59.0,Computer Science,Physics,D,False,-0.47,At cohort level
+S1077,Student 077,Female,5,67.97,4,84.8,7.1,5.3,65.8,English,Physics,D,True,-0.48,At cohort level
+S1185,Student 185,Male,4,67.7,4,57.7,7.9,5.6,57.5,English,Mathematics,D,False,-0.51,At cohort level
+S1039,Student 039,Female,3,67.47,4,66.475,4.8,7.0,64.5,Computer Science,English,D,True,-0.53,At cohort level
+S1154,Student 154,Male,3,67.15,4,74.6,3.1,7.2,55.7,English,Physics,D,False,-0.57,At cohort level
+S1018,Student 018,Female,3,66.6,4,70.9,5.8,7.4,57.4,English,Physics,D,False,-0.62,At cohort level
+S1047,Student 047,Female,6,66.58,4,72.5,3.2,6.7,60.2,English,Physics,D,True,-0.62,At cohort level
+S1132,Student 132,Male,3,65.73,4,74.5,5.4,5.875,51.1,English,Mathematics,D,False,-0.71,At cohort level
+S1196,Student 196,Female,5,65.65,4,69.7,5.9,7.3,58.1,Computer Science,Mathematics,D,False,-0.72,At cohort level
+S1041,Student 041,Female,3,65.64,4,57.2,4.3,7.6,55.8,Computer Science,Physics,D,False,-0.72,At cohort level
+S1189,Student 189,Male,6,65.53,4,59.4,5.3,6.5,50.9,English,Physics,D,False,-0.73,At cohort level
+S1037,Student 037,Female,6,65.45,4,65.8,3.6,7.4,62.4,Mathematics,English,D,True,-0.74,At cohort level
+S1158,Student 158,Male,2,65.3,4,50.8,6.0,5.8,53.7,English,Computer Science,D,False,-0.75,At cohort level
+S1152,Student 152,Male,2,65.08,4,72.1,4.0,5.5,63.5,Computer Science,Mathematics,D,True,-0.77,At cohort level
+S1120,Student 120,Male,4,64.7,4,63.6,4.6,6.9,54.0,English,Physics,D,False,-0.81,At cohort level
+S1218,Student 218,Female,4,64.18,4,56.2,7.9,6.6,51.8,English,Mathematics,D,False,-0.86,At cohort level
+S1090,Student 090,Male,4,64.15,4,69.6,4.3,6.0,57.9,English,Physics,D,False,-0.87,At cohort level
+S1211,Student 211,Male,6,63.48,4,61.5,4.8,5.0,56.3,Computer Science,Mathematics,D,False,-0.93,At cohort level
+S1109,Student 109,Female,6,63.38,4,67.525,4.4750000000000005,6.85,51.1,English,Mathematics,D,False,-0.94,At cohort level
+S1212,Student 212,Male,5,63.0,4,72.0,8.1,6.1,59.0,Mathematics,Computer Science,D,False,-0.98,At cohort level
+S1032,Student 032,Male,5,62.98,4,63.699999999999996,4.0,8.5,56.7,Physics,Mathematics,D,False,-0.98,At cohort level
+S1210,Student 210,Male,5,62.82,4,74.4,2.6,6.775,48.6,Computer Science,Mathematics,D,False,-1.0,At cohort level
+S1202,Student 202,Female,1,62.3,1,66.5,2.1,5.1,62.3,Physics,English,D,True,-1.05,Below cohort
+S1085,Student 085,Female,6,61.97,3,72.5,3.5,6.8,57.8,Computer Science,Physics,D,False,-1.08,Below cohort
+S1165,Student 165,Male,5,61.9,4,70.4,7.4,6.4,46.0,English,Computer Science,D,False,-1.09,Below cohort
+S1022,Student 022,Female,4,61.8,4,69.5,6.65,6.4,51.5,English,Mathematics,D,False,-1.1,Below cohort
+S1202,Student 202,Male,1,61.57,3,66.5,4.166666666666667,5.1,54.9,Physics,English,D,False,-1.12,Below cohort
+S1153,Student 153,Female,3,61.35,4,71.8,5.0,7.4,53.7,Computer Science,Physics,D,False,-1.15,Below cohort
+S1044,Student 044,Female,5,61.18,4,52.6,5.5,8.6,54.7,English,Physics,D,False,-1.16,Below cohort
+S1232,Student 232,Female,4,61.12,4,49.5,1.0,7.2,45.5,English,Physics,D,False,-1.17,Below cohort
+S1193,Student 193,Female,4,61.0,4,52.1,7.7,4.7,55.0,Computer Science,Physics,D,False,-1.18,Below cohort
+S1195,Student 195,Female,4,60.58,4,53.8,5.3,7.6,55.4,English,Physics,D,False,-1.22,Below cohort
+S1124,Student 124,Female,1,60.42,4,66.9,6.5,7.4,56.6,Physics,English,D,False,-1.24,Below cohort
+S1064,Student 064,Male,2,59.8,4,49.9,2.7,5.4,39.5,English,Physics,F,False,-1.3,Below cohort
+S1045,Student 045,Male,2,59.62,4,66.1,7.3,8.3,55.2,Mathematics,Computer Science,F,False,-1.32,Below cohort
+S1066,Student 066,Male,1,59.32,4,53.4,2.7,6.6,57.9,Computer Science,Mathematics,F,False,-1.35,Below cohort
+S1160,Student 160,Male,6,59.0,4,60.099999999999994,3.2,5.8,43.8,Computer Science,Physics,F,False,-1.38,Below cohort
+S1055,Student 055,Male,4,58.92,4,60.625,4.3,6.3,55.3,Computer Science,Mathematics,F,False,-1.39,Below cohort
+S1118,Student 118,Male,5,58.92,4,71.2,2.5,6.6,50.3,English,Physics,F,False,-1.39,Below cohort
+S1117,Student 117,Male,4,58.28,4,64.5,3.1,6.9,44.3,English,Mathematics,F,False,-1.45,Below cohort
+S1065,Student 065,Male,5,57.85,4,64.3,4.175,8.3,46.8,English,Physics,F,False,-1.5,Below cohort
+S1063,Student 063,Male,2,57.8,4,77.9,0.5,7.6,52.8,Computer Science,English,F,False,-1.5,Below cohort
+S1157,Student 157,Female,2,57.2,4,58.4,2.2,6.3,49.5,English,Physics,F,False,-1.56,Below cohort
+S1150,Student 150,Female,3,57.18,4,67.3,5.3,6.1,54.0,Physics,English,F,False,-1.56,Below cohort
+S1217,Student 217,Female,5,56.88,4,61.6,2.6,6.4,48.1,Computer Science,Mathematics,F,False,-1.59,Below cohort
+S1019,Student 019,Male,6,56.15,4,43.0,3.6,9.1,52.7,Computer Science,English,F,False,-1.67,Below cohort
+S1116,Student 116,Male,5,55.78,4,58.2,1.4,7.6,44.6,Mathematics,English,F,False,-1.7,Below cohort
+S1119,Student 119,Female,4,55.65,4,50.8,0.5,8.6,49.2,Physics,Mathematics,F,False,-1.72,Below cohort
+S1011,Student 011,Female,6,55.55,4,45.8,0.5,7.4,43.9,Mathematics,Physics,F,False,-1.73,Below cohort
+S1213,Student 213,Female,6,55.35,4,83.5,0.5,7.6,48.5,Mathematics,Physics,F,False,-1.75,Below cohort
+S1236,Student 236,Male,5,55.1,4,63.9,3.35,6.8,41.5,English,Physics,F,False,-1.77,Below cohort
+S1235,Student 235,Female,6,55.0,1,55.6,0.5,7.0,55.0,English,Physics,F,False,-1.78,Below cohort
+S1235,Student 235,Male,6,54.6,3,55.6,0.5,7.0,45.0,English,Physics,F,False,-1.82,Below cohort
+S1133,Student 133,Male,5,54.58,4,59.4,5.675,5.4,43.9,English,Physics,F,False,-1.82,Below cohort
+S1026,Student 026,Female,3,54.35,4,68.6,2.5,8.0,36.3,English,Physics,F,False,-1.85,Below cohort
+S1038,Student 038,Female,1,54.28,4,67.0,7.2,5.2,43.5,Computer Science,Physics,F,False,-1.85,Below cohort
+S1225,Student 225,Female,1,54.08,4,70.2,3.8,6.6,42.6,Computer Science,Mathematics,F,False,-1.87,Below cohort
+S1074,Student 074,Female,2,53.45,4,56.6,0.5,7.6,41.5,English,Mathematics,F,False,-1.94,Below cohort
+S1159,Student 159,Male,5,53.32,4,59.199999999999996,2.7,6.6,43.3,English,Physics,F,False,-1.95,Below cohort
+S1085,Student 085,Male,6,49.8,1,72.5,3.5,6.8,49.8,Computer Science,Physics,F,False,-2.3,Below cohort
+S1186,Student 186,Male,5,46.98,4,70.7,0.5,4.0,41.5,Mathematics,Physics,F,False,-2.58,Below cohort
+S1203,Student 203,Male,6,45.15,4,63.0,0.8,6.0,37.2,English,Mathematics,F,False,-2.76,Below cohort
+S1123,Student 123,Female,5,45.05,4,46.1,0.5,9.0,36.4,English,Physics,F,False,-2.77,Below cohort
+S1034,Student 034,Female,5,44.62,4,48.25,0.5,8.1,41.4,Mathematics,Physics,F,False,-2.82,Below cohort
+S1027,Student 027,Female,4,43.85,4,44.7,2.45,5.1,41.4,Physics,English,F,False,-2.89,Below cohort

@@ -1,0 +1,8 @@
+# Core stack for the project
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+
+# Notebook + test tooling (optional for viewing the results)
+jupyter>=1.0
+pytest>=8.0
